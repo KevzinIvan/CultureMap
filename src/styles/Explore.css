@@ -1,0 +1,68 @@
+
+.explore-page {
+  min-height: 100vh;
+  background: #101820;
+  color: white;
+  overflow-x: clip;
+}
+
+.explore-content {
+  position: relative;
+  margin-top: 80px;
+  min-height: calc(100vh - 80px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 45px 20px 0;
+}
+
+.explore-heading {
+  text-align: center;
+  z-index: 2;
+  transition: transform 280ms ease;
+}
+
+.explore-heading h1 {
+  font-size: 42px;
+  margin: 12px 0;
+}
+
+.explore-heading p:not(.eyebrow) {
+  color: #aab4bd;
+  font-size: 15px;
+}
+
+.explore-globe {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: -5px;
+  transition: transform 280ms ease;
+}
+
+.explore-globe canvas {
+  cursor: grab;
+}
+
+.explore-globe canvas:active {
+  cursor: grabbing;
+}
+
+@media (min-width: 769px) {
+  .explore-content.has-country-sidebar .explore-heading,
+  .explore-content.has-country-sidebar .explore-globe {
+    transform: translateX(160px);
+  }
+}
+
+@media (max-width: 768px) {
+  .explore-heading h1 {
+    font-size: 30px;
+  }
+
+  .explore-globe {
+    transform: scale(0.75);
+    transform-origin: top center;
+  }
+}
