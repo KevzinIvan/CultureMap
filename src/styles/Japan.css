@@ -1,0 +1,115 @@
+.japan-page {
+  min-height: 100vh;
+  background: #101820;
+  color: #f5f1e8;
+}
+
+.japan-content {
+  width: min(100% - 48px, 920px);
+  margin: 0 auto;
+  padding: 112px 0 80px;
+}
+
+.japan-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #c5c8c8;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.japan-back-link:hover,
+.japan-back-link:focus-visible {
+  color: #c4f36a;
+}
+
+.japan-intro {
+  max-width: 720px;
+  padding: 64px 0 48px;
+}
+
+.japan-intro h1 {
+  margin: 14px 0 18px;
+  font-size: clamp(64px, 12vw, 112px);
+  line-height: 0.95;
+  letter-spacing: -5px;
+}
+
+.japan-intro h1 span {
+  color: #c4f36a;
+}
+
+.japan-lead {
+  max-width: 620px;
+  color: #aab4bd;
+  font-size: clamp(18px, 2.5vw, 24px);
+  line-height: 1.55;
+}
+
+.japan-facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.japan-facts div {
+  min-height: 112px;
+  padding: 22px 18px 22px 0;
+}
+
+.japan-facts dt {
+  margin-bottom: 10px;
+  color: #aab4bd;
+  font-size: 13px;
+}
+
+.japan-facts dd {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.japan-section {
+  max-width: 700px;
+  padding: 48px 0 8px;
+}
+
+.japan-section .eyebrow {
+  margin-bottom: 14px;
+}
+
+.japan-section h2 {
+  margin-bottom: 14px;
+  font-size: clamp(24px, 4vw, 32px);
+  line-height: 1.2;
+}
+
+.japan-section > p:last-child {
+  color: #aab4bd;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+@media (max-width: 700px) {
+  .japan-content {
+    width: min(100% - 32px, 920px);
+    padding-top: 104px;
+  }
+
+  .japan-intro {
+    padding: 48px 0 36px;
+  }
+
+  .japan-intro h1 {
+    letter-spacing: -3px;
+  }
+
+  .japan-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .japan-facts div {
+    min-height: 92px;
+  }
+}

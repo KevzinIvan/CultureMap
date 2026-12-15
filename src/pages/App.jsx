@@ -5,6 +5,7 @@ import '../styles/App.css'
 import '../styles/Home.css'
 import GlobeView from '../components/Globe'
 import Explore from './Explore'
+import Japan from './Japan'
 
 function Home() {
   return (
@@ -55,6 +56,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/explore" element={<Explore />} />
+        <Route path="/country/japan" element={<Japan />} />
       </Routes>
     </BrowserRouter>
   )
