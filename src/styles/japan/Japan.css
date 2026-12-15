@@ -19,21 +19,13 @@
   place-items: center;
   background:
     linear-gradient(135deg, rgba(17, 24, 32, 0.72), rgba(24, 18, 24, 0.58)),
-    url("../assets/Sakura.jpg") center 48% / cover no-repeat;
+    url("../../assets/Sakura.jpg") center 48% / cover no-repeat;
 }
 
 .japan-summary > canvas {
   position: absolute;
   inset: 0;
   pointer-events: none;
-}
-
-.japan-summary .japan-back-link {
-  position: absolute;
-  top: 32px;
-  left: max(24px, 5%);
-  z-index: 20;
-  color: #f5f1e8;
 }
 
 .japan-summary-inner {
@@ -51,9 +43,12 @@
 }
 
 .japan-summary .japan-intro h1 {
-  color: #f5f1e8;
+  margin: 14px 0 18px;
   font-size: clamp(72px, 10vw, 128px);
+  line-height: 0.95;
+  color: #f5f1e8;
   text-align: center;
+  letter-spacing: -5px;
 }
 
 .japan-summary .japan-intro h1 span {
@@ -64,6 +59,8 @@
   max-width: 700px;
   margin: 0 auto;
   color: #c8cdd1;
+  font-size: clamp(18px, 2.5vw, 24px);
+  line-height: 1.55;
   text-align: center;
 }
 
@@ -72,6 +69,12 @@
   margin: 0 auto;
   padding: 72px 0 80px;
   scroll-snap-align: start;
+}
+
+.japan-content > hr {
+  margin: 120px 0 72px;
+  border: 0;
+  border-top: 1px solid rgba(16, 24, 32, 0.18);
 }
 
 .japan-back-link {
@@ -88,64 +91,16 @@
   color: #BA2636;
 }
 
-.japan-intro {
-  max-width: 720px;
-  padding: 64px 0 48px;
-}
-
-.japan-intro h1 {
-  margin: 14px 0 18px;
-  font-size: clamp(64px, 12vw, 112px);
-  line-height: 0.95;
-  color: #B33A3A;
-  letter-spacing: -5px;
-}
-
-.japan-intro h1 span {
-  color: #B33A3A;
-}
-
-.japan-lead {
-  max-width: 620px;
-  color: #aab4bd;
-  font-size: clamp(18px, 2.5vw, 24px);
-  line-height: 1.55;
-}
-
-.japan-facts {
+.japan-summary .japan-facts {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  border-top: 1px solid rgb(0, 0, 0);
-  border-bottom: 1px solid rgb(0, 0, 0);
-}
-
-.japan-facts div {
-  min-height: 112px;
-  padding: 22px 18px 22px 0;
-}
-
-.japan-facts dt {
-  margin-bottom: 10px;
-  color: #1B1B1B;
-  font-size: 13px;
-}
-
-.japan-facts dd {
-  font-size: 16px;
-  color: #aab4bd;
-  line-height: 1.5;
-}
-
-.japan-summary .angka {
-  color: #e8a0ad;
-}
-
-.japan-summary .japan-facts {
-  border-color: rgba(255, 255, 255, 0.18);
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
   text-align: left;
 }
 
 .japan-summary .japan-facts div {
+  min-height: 112px;
   padding: 22px;
   border-right: 1px solid rgba(255, 255, 255, 0.12);
 }
@@ -155,29 +110,19 @@
 }
 
 .japan-summary .japan-facts dt {
+  margin-bottom: 10px;
   color: #e8a0ad;
+  font-size: 13px;
 }
 
 .japan-summary .japan-facts dd {
   color: #f5f1e8;
-}
-
-.japan-section {
-  max-width: 700px;
-  padding: 48px 0 8px;
-}
-
-.japan-section h2 {
-  margin-bottom: 14px;
-  font-size: clamp(24px, 4vw, 32px);
-  color: black;
-  line-height: 1.2;
-}
-
-.japan-section > p:last-child {
-  color: #aab4bd;
   font-size: 16px;
-  line-height: 1.8;
+  line-height: 1.5;
+}
+
+.japan-summary .angka {
+  color: #e8a0ad;
 }
 
 .angka {

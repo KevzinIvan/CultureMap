@@ -1,0 +1,139 @@
+{
+  "common": {
+    "backToExplore": "Back to Explore",
+    "languageLabel": "Select language",
+    "pageTools": "Japan page tools",
+    "switchToEnglish": "Switch to English",
+    "switchToIndonesian": "Switch to Indonesian",
+    "dialects": "Dialects",
+    "quiz": "Quiz",
+    "landmarkGallery": "Japan landmark gallery",
+    "previousLandmark": "Previous landmark",
+    "nextLandmark": "Next landmark",
+    "cuisineGallery": "Japan cuisine gallery",
+    "previousCuisine": "Previous cuisine",
+    "nextCuisine": "Next cuisine",
+    "festivalGallery": "Swipe to explore Japanese festivals",
+    "showFestival": "Show {{name}}",
+    "previousFestival": "Previous festival",
+    "nextFestival": "Next festival"
+  },
+  "japan": {
+    "eyebrow": "EXPLORE EAST ASIA",
+    "title": "Japan",
+    "intro": "An archipelago where centuries-old traditions exist side by side with modern life.",
+    "facts": {
+      "capitalCity": {
+        "label": "Capital City",
+        "value": "Tokyo"
+      },
+      "language": {
+        "label": "Language",
+        "value": "Japanese"
+      },
+      "region": {
+        "label": "Region",
+        "value": "East Asia"
+      },
+      "majorIslands": {
+        "label": "Major Islands",
+        "value": "Honshu, Hokkaido, Kyushu, Shikoku"
+      }
+    },
+    "sections": {
+      "landmarks": "LANDMARKS",
+      "cuisine": "CUISINE",
+      "festivals": "FESTIVALS"
+    },
+    "landmarks": {
+      "mountFuji": {
+        "name": "Mount Fuji",
+        "place": "Honshu",
+        "alt": "Mount Fuji with cherry blossoms in the foreground",
+        "description": "Mount Fuji is Japan's highest mountain and one of its most recognizable landmarks. Its snow-capped peak has inspired artists and travelers for centuries, while the surrounding Fuji Five Lakes region offers scenic views, walking trails, and access to nearby shrines. The mountain is especially popular to climb during the summer season."
+      },
+      "sensoji": {
+        "name": "Senso-ji Temple",
+        "place": "Asakusa, Tokyo",
+        "alt": "Illuminated five-story pagoda at Senso-ji Temple in Asakusa",
+        "description": "Senso-ji is Tokyo's oldest Buddhist temple and a major landmark in the historic Asakusa district. Its grounds include the striking five-story pagoda, temple halls, and Nakamise-dori, a shopping street leading toward the main entrance. The neighborhood offers a glimpse of traditional Tokyo alongside the energy of the modern city."
+      },
+      "yasakaPagoda": {
+        "name": "Yasaka Pagoda",
+        "place": "Kyoto",
+        "alt": "Yasaka Pagoda and historic streets in Kyoto",
+        "description": "Yasaka Pagoda rises above the preserved streets of Kyoto's Higashiyama district. The five-story pagoda is part of Hokan-ji Temple, and its silhouette has become one of the city's most recognizable views. The surrounding lanes are lined with traditional wooden buildings, small shops, and teahouses that reflect Kyoto's historic atmosphere."
+      },
+      "shibuyaCrossing": {
+        "name": "Shibuya Crossing",
+        "place": "Tokyo",
+        "alt": "Shibuya Crossing and its bright city signs in Tokyo",
+        "description": "Shibuya Crossing is one of Tokyo's best-known intersections, where pedestrians move through the junction from several directions whenever the traffic lights change. The surrounding streets glow with large video screens and signs, capturing the fast-paced energy of the city. Nearby, visitors can explore shops, cafes, and the Hachiko statue just outside Shibuya Station."
+      },
+      "glicoRunningMan": {
+        "name": "Glico Running Man",
+        "place": "Osaka",
+        "alt": "The famous Glico Running Man sign in Osaka",
+        "description": "The Glico Running Man sign is an iconic fixture above the Dotonbori canal in central Osaka. First installed in 1935, the illuminated runner has become a popular meeting point and photo spot in the lively entertainment district. Dotonbori is also known for its colorful billboards, canal-side walks, and local favorites such as takoyaki and okonomiyaki."
+      }
+    },
+    "cuisine": {
+      "sushi": {
+        "name": "Sushi",
+        "type": "Vinegared rice and seasonal toppings",
+        "alt": "Japanese sushi served with fresh toppings",
+        "description": "Sushi pairs vinegared rice with ingredients such as seafood, vegetables, and egg. From nigiri to maki rolls, its flavors and presentation vary by region and season."
+      },
+      "ramen": {
+        "name": "Ramen",
+        "type": "Noodles in a savory broth",
+        "alt": "A bowl of Japanese ramen with toppings",
+        "description": "Ramen brings wheat noodles together with a richly flavored broth and toppings such as sliced pork, egg, and scallions. Broths and styles differ across Japan, making it a dish with many regional variations."
+      },
+      "soba": {
+        "name": "Soba",
+        "type": "Buckwheat noodles",
+        "alt": "Japanese soba noodles ready to serve",
+        "description": "Made with buckwheat flour, soba has a distinctive nutty flavor. It can be served chilled with a dipping sauce or warm in a light broth, so it is enjoyed throughout the year."
+      },
+      "gyudon": {
+        "name": "Gyudon",
+        "type": "A comforting rice bowl",
+        "alt": "Gyudon beef and onion rice bowl",
+        "description": "Gyudon is a hearty bowl of rice topped with thinly sliced beef and onions simmered in a lightly sweet, savory sauce. It is a familiar everyday meal found across Japan."
+      },
+      "dango": {
+        "name": "Dango",
+        "type": "Sweet rice dumplings",
+        "alt": "Japanese dango rice dumplings on skewers",
+        "description": "Dango are chewy dumplings made from rice flour, often served on skewers. They come with different toppings and are especially associated with seasonal gatherings and enjoying the changing scenery."
+      }
+    },
+    "festivals": {
+      "aomoriNebuta": {
+        "name": "Aomori Nebuta Matsuri",
+        "place": "Aomori",
+        "alt": "Illuminated Nebuta float at the Aomori festival",
+        "description": "Each summer, Aomori's streets fill with enormous illuminated floats depicting warriors, historical figures, and kabuki characters. They move through the city to Nebuta bayashi, a lively ensemble of drums, flutes, and hand cymbals, while haneto dancers jump alongside and call “Rassera.” On the festival's final evening, floats are carried by boat across Aomori Bay, followed by fireworks."
+      },
+      "gionMatsuri": {
+        "name": "Gion Matsuri",
+        "place": "Kyoto",
+        "alt": "Decorated festival float during Kyoto's Gion Matsuri",
+        "description": "Gion Matsuri is a month-long July celebration of Yasaka Shrine. Its best-known events are the Yamahoko float processions on July 17 and 24, when richly decorated floats travel through central Kyoto. The festival traces its origins to rites held in 869 during an epidemic. During the festivities, local homes also display heirloom folding screens and other cultural treasures, giving the month a strong neighborhood character."
+      },
+      "sanjaMatsuri": {
+        "name": "Sanja Matsuri",
+        "place": "Asakusa, Tokyo",
+        "alt": "Portable shrine carried through Asakusa during Sanja Matsuri",
+        "description": "Held over the third full weekend in May, Sanja Matsuri brings hundreds of portable shrines, or mikoshi, through Asakusa. Friday's Daigyoretsu procession features people in Edo-period costumes, musicians, and performers; Saturday brings local mikoshi to the shrines for blessings; and on Sunday, the three main Asakusa Shrine mikoshi are carried through the streets. Drums, flutes, food stalls, and festival games fill the neighborhood throughout the celebration."
+      },
+      "tenjinMatsuri": {
+        "name": "Tenjin Matsuri",
+        "place": "Osaka",
+        "alt": "Festival boat illuminated during Osaka's Tenjin Matsuri",
+        "description": "Tenjin Matsuri is centered on Osaka Tenmangu and honors Sugawara Michizane, the deity associated with learning. The festival begins with shrine and river rituals, followed by a lively land procession of portable shrines, musicians, dancers, and performers in traditional costume. On the evening of July 25, mikoshi are carried onto illuminated boats on the Okawa River; bonfires and fireworks bring the celebration to a close."
+      }
+    }
+  }
+}

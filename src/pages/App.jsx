@@ -5,7 +5,7 @@ import '../styles/App.css'
 import '../styles/Home.css'
 import GlobeView from '../components/Globe'
 import Explore from './Explore'
-import Japan from './Japan'
+import Japan from './japan/Japan'
 
 function Home() {
   return (

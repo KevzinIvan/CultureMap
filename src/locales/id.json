@@ -1,0 +1,139 @@
+{
+  "common": {
+    "backToExplore": "Kembali ke Eksplorasi",
+    "languageLabel": "Pilih bahasa",
+    "pageTools": "Menu halaman Jepang",
+    "switchToEnglish": "Ubah ke bahasa Inggris",
+    "switchToIndonesian": "Ubah ke bahasa Indonesia",
+    "dialects": "Dialek",
+    "quiz": "Kuis",
+    "landmarkGallery": "Galeri landmark Jepang",
+    "previousLandmark": "Landmark sebelumnya",
+    "nextLandmark": "Landmark berikutnya",
+    "cuisineGallery": "Galeri kuliner Jepang",
+    "previousCuisine": "Kuliner sebelumnya",
+    "nextCuisine": "Kuliner berikutnya",
+    "festivalGallery": "Geser untuk melihat festival Jepang",
+    "showFestival": "Tampilkan {{name}}",
+    "previousFestival": "Festival sebelumnya",
+    "nextFestival": "Festival berikutnya"
+  },
+  "japan": {
+    "eyebrow": "JELAJAHI ASIA TIMUR",
+    "title": "Jepang",
+    "intro": "Negeri kepulauan tempat tradisi berusia berabad-abad berjalan berdampingan dengan kehidupan modern.",
+    "facts": {
+      "capitalCity": {
+        "label": "Ibu Kota",
+        "value": "Tokyo"
+      },
+      "language": {
+        "label": "Bahasa",
+        "value": "Bahasa Jepang"
+      },
+      "region": {
+        "label": "Wilayah",
+        "value": "Asia Timur"
+      },
+      "majorIslands": {
+        "label": "Pulau-Pulau Utama",
+        "value": "Honshu, Hokkaido, Kyushu, Shikoku"
+      }
+    },
+    "sections": {
+      "landmarks": "LANDMARK",
+      "cuisine": "KULINER",
+      "festivals": "FESTIVAL"
+    },
+    "landmarks": {
+      "mountFuji": {
+        "name": "Gunung Fuji",
+        "place": "Honshu",
+        "alt": "Gunung Fuji dengan bunga sakura di latar depan",
+        "description": "Gunung Fuji adalah gunung tertinggi di Jepang sekaligus salah satu landmark paling dikenal di negara ini. Puncaknya yang tertutup salju telah menginspirasi seniman dan wisatawan selama berabad-abad. Kawasan Lima Danau Fuji di sekitarnya menawarkan pemandangan indah, jalur pendakian, dan akses ke kuil-kuil terdekat. Gunung ini ramai didaki terutama selama musim panas."
+      },
+      "sensoji": {
+        "name": "Kuil Senso-ji",
+        "place": "Asakusa, Tokyo",
+        "alt": "Pagoda lima tingkat yang diterangi di Kuil Senso-ji, Asakusa",
+        "description": "Senso-ji adalah kuil Buddha tertua di Tokyo dan landmark penting di kawasan bersejarah Asakusa. Kompleksnya mencakup pagoda lima tingkat yang mencolok, aula kuil, serta Nakamise-dori, jalan pertokoan yang mengarah ke pintu masuk utama. Kawasan ini memperlihatkan sisi tradisional Tokyo yang hidup berdampingan dengan suasana kota modern."
+      },
+      "yasakaPagoda": {
+        "name": "Pagoda Yasaka",
+        "place": "Kyoto",
+        "alt": "Pagoda Yasaka dan jalan-jalan bersejarah di Kyoto",
+        "description": "Pagoda Yasaka menjulang di atas jalan-jalan yang terpelihara di kawasan Higashiyama, Kyoto. Pagoda lima tingkat ini merupakan bagian dari Kuil Hokan-ji dan siluetnya menjadi salah satu pemandangan kota yang paling dikenal. Gang-gang di sekitarnya dipenuhi bangunan kayu tradisional, toko kecil, dan kedai teh yang mencerminkan suasana bersejarah Kyoto."
+      },
+      "shibuyaCrossing": {
+        "name": "Persimpangan Shibuya",
+        "place": "Tokyo",
+        "alt": "Persimpangan Shibuya dengan papan-papan kota yang terang di Tokyo",
+        "description": "Persimpangan Shibuya adalah salah satu persimpangan paling terkenal di Tokyo. Saat lampu lalu lintas berubah, pejalan kaki melintasi persimpangan dari berbagai arah sekaligus. Jalan-jalan di sekitarnya diterangi layar video besar dan papan reklame yang menggambarkan energi kota yang serba cepat. Di dekatnya, pengunjung dapat menjelajahi berbagai toko, kafe, dan patung Hachiko di luar Stasiun Shibuya."
+      },
+      "glicoRunningMan": {
+        "name": "Papan Glico Running Man",
+        "place": "Osaka",
+        "alt": "Papan ikonis Glico Running Man di Osaka",
+        "description": "Papan Glico Running Man yang ikonis berdiri di atas kanal Dotonbori, pusat kota Osaka. Dipasang pertama kali pada 1935, sosok pelari bercahaya ini menjadi tempat janjian dan lokasi foto populer di kawasan hiburan yang ramai. Dotonbori juga dikenal dengan papan reklame warna-warni, jalur di tepi kanal, serta makanan khas seperti takoyaki dan okonomiyaki."
+      }
+    },
+    "cuisine": {
+      "sushi": {
+        "name": "Sushi",
+        "type": "Nasi berbumbu cuka dan topping musiman",
+        "alt": "Sajian sushi Jepang dengan topping segar",
+        "description": "Sushi memadukan nasi berbumbu cuka dengan bahan seperti makanan laut, sayuran, dan telur. Mulai dari nigiri hingga gulungan maki, rasa dan penyajiannya berbeda-beda menurut wilayah dan musim."
+      },
+      "ramen": {
+        "name": "Ramen",
+        "type": "Mi dalam kuah gurih",
+        "alt": "Semangkuk ramen Jepang dengan aneka topping",
+        "description": "Ramen menyatukan mi gandum dengan kuah kaya rasa dan topping seperti irisan daging babi, telur, serta daun bawang. Jenis kuah dan racikannya berbeda di berbagai daerah Jepang, sehingga setiap wilayah punya variasi khas."
+      },
+      "soba": {
+        "name": "Soba",
+        "type": "Mi soba dari gandum kuda",
+        "alt": "Mi soba Jepang siap disajikan",
+        "description": "Terbuat dari tepung gandum kuda, soba memiliki cita rasa khas dengan aroma kacang. Mi ini dapat disajikan dingin dengan saus cocol atau hangat dalam kuah ringan, sehingga dinikmati sepanjang tahun."
+      },
+      "gyudon": {
+        "name": "Gyudon",
+        "type": "Semangkuk nasi hangat dan mengenyangkan",
+        "alt": "Semangkuk gyudon dengan daging sapi dan bawang",
+        "description": "Gyudon adalah semangkuk nasi dengan topping irisan tipis daging sapi dan bawang bombai yang dimasak dalam saus gurih bercita rasa sedikit manis. Hidangan ini merupakan makanan sehari-hari yang mudah dijumpai di Jepang."
+      },
+      "dango": {
+        "name": "Dango",
+        "type": "Kue bola-bola beras manis",
+        "alt": "Dango, bola-bola beras Jepang yang ditusuk pada sate",
+        "description": "Dango adalah kudapan kenyal dari tepung beras yang sering disajikan dengan tusuk sate. Topping-nya beragam dan kudapan ini lekat dengan acara musiman serta tradisi menikmati pergantian suasana alam."
+      }
+    },
+    "festivals": {
+      "aomoriNebuta": {
+        "name": "Aomori Nebuta Matsuri",
+        "place": "Aomori",
+        "alt": "Wahana Nebuta yang bercahaya dalam festival Aomori",
+        "description": "Setiap musim panas, jalan-jalan Aomori dipenuhi wahana besar bercahaya yang menggambarkan kesatria, tokoh sejarah, dan karakter kabuki. Wahana bergerak diiringi Nebuta bayashi, musik meriah dari taiko, seruling, dan simbal tangan. Para penari haneto melompat dan menari di sepanjang jalan sambil menyerukan “Rassera.” Pada malam terakhir festival, wahana dibawa dengan perahu melintasi Teluk Aomori, lalu ditutup dengan pertunjukan kembang api."
+      },
+      "gionMatsuri": {
+        "name": "Gion Matsuri",
+        "place": "Kyoto",
+        "alt": "Wahana hias dalam Gion Matsuri di Kyoto",
+        "description": "Gion Matsuri adalah perayaan selama sebulan penuh di bulan Juli untuk Kuil Yasaka. Acara yang paling dikenal adalah parade wahana Yamahoko pada 17 dan 24 Juli, saat wahana berhias indah melintasi pusat Kyoto. Asal-usul festival ini berakar pada ritual tahun 869 saat terjadi wabah. Selama perayaan, rumah-rumah setempat juga memamerkan sekat lipat warisan keluarga dan berbagai benda budaya, sehingga suasananya terasa erat dengan kehidupan warga."
+      },
+      "sanjaMatsuri": {
+        "name": "Sanja Matsuri",
+        "place": "Asakusa, Tokyo",
+        "alt": "Kuil portabel yang diarak di Asakusa saat Sanja Matsuri",
+        "description": "Digelar pada akhir pekan ketiga bulan Mei, Sanja Matsuri membawa ratusan kuil portabel atau mikoshi berkeliling Asakusa. Pada Jumat sore, parade Daigyoretsu menampilkan warga berkostum zaman Edo, musisi, dan para penampil. Hari Sabtu diisi dengan pemberkatan mikoshi dari lingkungan sekitar, sedangkan pada Minggu, tiga mikoshi utama Kuil Asakusa diarak melalui jalan-jalan. Suara taiko dan seruling, kedai makanan, serta permainan festival meramaikan kawasan sepanjang perayaan."
+      },
+      "tenjinMatsuri": {
+        "name": "Tenjin Matsuri",
+        "place": "Osaka",
+        "alt": "Perahu festival bercahaya dalam Tenjin Matsuri di Osaka",
+        "description": "Tenjin Matsuri berpusat di Kuil Osaka Tenmangu dan menghormati Sugawara Michizane, sosok yang dikaitkan dengan ilmu pengetahuan. Festival dimulai dengan ritual di kuil dan sungai, lalu dilanjutkan parade darat yang meriah dengan kuil portabel, musisi, penari, dan peserta berkostum tradisional. Pada malam 25 Juli, mikoshi dibawa ke atas perahu bercahaya di Sungai Okawa. Api unggun di atas perahu dan kembang api menutup perayaan."
+      }
+    }
+  }
+}
