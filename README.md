@@ -1,16 +1,112 @@
-# React + Vite
+# CultureMap
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+CultureMap adalah situs web interaktif untuk menjelajahi budaya, bahasa, tradisi, dan karakter regional dari berbagai negara melalui tampilan globe digital.
 
-Currently, two official plugins are available:
+## Fitur Utama
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Globe interaktif dengan rotasi dan kontrol zoom.
+- Pemilihan benua untuk mempersempit marker negara.
+- Informasi singkat tentang bahasa, sistem tulisan, kawasan, dan budaya negara.
+- Gambar pratinjau untuk setiap negara.
+- Halaman detail budaya Jepang.
+- Navigasi antarmuka berbasis React Router.
+- Tampilan responsif dengan CSS kustom.
 
-## React Compiler
+## Negara yang Tersedia
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Saat ini CultureMap menyediakan data untuk:
 
-## Expanding the ESLint configuration
+| Asia | Eropa | Afrika | Amerika | Oceania |
+|---|---|---|---|---|
+| Jepang | Prancis | Maroko | Amerika Serikat | Australia |
+| Korea | | | Brasil | |
+| Tiongkok | | | | |
+| Indonesia | | | | |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Teknologi
+
+- React 19
+- Vite 8
+- React Router DOM 7
+- React Globe GL
+- React Icons
+- JavaScript (ES Modules)
+- CSS
+
+## Prasyarat
+
+Pastikan perangkat telah memiliki:
+
+- Node.js versi 20 atau yang lebih baru
+- npm
+
+## Instalasi dan Menjalankan Project
+
+Clone repository:
+
+```bash
+git clone https://github.com/KevzinIvan/CultureMap.git
+cd CultureMap
+```
+
+Pasang dependensi:
+
+```bash
+npm install
+```
+
+Jalankan server pengembangan:
+
+```bash
+npm run dev
+```
+
+Buka alamat lokal yang ditampilkan Vite, biasanya `http://localhost:5173`.
+
+## Script yang Tersedia
+
+| Perintah | Fungsi |
+|---|---|
+| `npm run dev` | Menjalankan server pengembangan |
+| `npm run build` | Membuat build produksi |
+| `npm run preview` | Meninjau hasil build produksi |
+| `npm run lint` | Menjalankan pemeriksaan ESLint |
+
+## Rute Halaman
+
+| Rute | Keterangan |
+|---|---|
+| `/` | Halaman beranda |
+| `/explore` | Globe penjelajah dan pemilihan negara |
+| `/country/japan` | Halaman detail budaya Jepang |
+
+## Struktur Direktori
+
+```text
+CultureMap/
+├── public/
+├── src/
+│   ├── assets/         # Gambar negara dan aset visual
+│   ├── components/     # Komponen globe dan navigasi
+│   ├── data/           # Data koordinat benua
+│   ├── pages/          # Halaman Home, Explore, dan Japan
+│   ├── styles/         # Stylesheet CSS
+│   └── main.jsx        # Entry point aplikasi
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## Kontribusi
+
+Kontribusi dapat dilakukan melalui:
+
+1. Fork repository ini.
+2. Buat branch fitur, misalnya `git checkout -b fitur/nama-fitur`.
+3. Commit perubahan, misalnya `git commit -m "Menambahkan fitur baru"`.
+4. Push branch ke repository fork.
+5. Buat Pull Request ke repository utama.
+
+## Lisensi
+
+Belum ada file lisensi yang ditambahkan pada proyek ini.
