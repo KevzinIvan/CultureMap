@@ -8,6 +8,8 @@ import mountFujiImage from "../assets/Japan/Mount-Fuji.jpg";
 import shibuyaImage from "../assets/Japan/Shibuya-Crossing.jpg";
 import { SakuraRain } from "sakura-rain/react";
 import "../styles/Japan.css";
+import "../styles/Japan-landmarks.css";
+import "../styles/Japan-responsive.css";
 
 function Japan() {
   const [summaryElement, setSummaryElement] = useState(null);
@@ -72,10 +74,10 @@ function Japan() {
       <section className="japan-summary" ref={setSummaryElement}>
         {summaryElement ? (
           <SakuraRain
-            count={195}
+            count={100}
             speed={1.0}
             wind={0.35}
-            size={[20, 32]}
+            size={[15, 18]}
             opacity={[0.45, 0.9]}
             zIndex={15}
             container={summaryElement}
@@ -84,7 +86,7 @@ function Japan() {
 
         <NavLink className="japan-back-link" to="/explore">
           <FiArrowLeft aria-hidden="true" />
-          Kembali ke globe
+          Back to Explore
         </NavLink>
 
         <div className="japan-summary-inner">
@@ -167,19 +169,6 @@ function Japan() {
               <FiChevronRight aria-hidden="true" />
             </button>
 
-            <div className="japan-landmark-dots" role="tablist" aria-label="Choose landmark">
-              {landmarks.map((landmark, index) => (
-                <button
-                  className={index === activeLandmark ? "active" : ""}
-                  type="button"
-                  key={landmark.name}
-                  onClick={() => setActiveLandmark(index)}
-                  aria-label={`Show ${landmark.name}`}
-                  aria-selected={index === activeLandmark}
-                  role="tab"
-                />
-              ))}
-            </div>
           </div>
         </section>
       </main>
