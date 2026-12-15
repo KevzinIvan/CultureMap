@@ -1,11 +1,11 @@
 .japan-page {
   min-height: 100vh;
-  background: #101820;
+  background: white;
   color: #f5f1e8;
 }
 
 .japan-content {
-  width: min(100% - 48px, 920px);
+  width: min(100% - 48px, 90%);
   margin: 0 auto;
   padding: 112px 0 80px;
 }
@@ -14,14 +14,14 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: #c5c8c8;
+  color: black;
   text-decoration: none;
   font-size: 14px;
 }
 
 .japan-back-link:hover,
 .japan-back-link:focus-visible {
-  color: #c4f36a;
+  color: #BA2636;
 }
 
 .japan-intro {
@@ -33,11 +33,12 @@
   margin: 14px 0 18px;
   font-size: clamp(64px, 12vw, 112px);
   line-height: 0.95;
+  color: #B33A3A;
   letter-spacing: -5px;
 }
 
 .japan-intro h1 span {
-  color: #c4f36a;
+  color: #B33A3A;
 }
 
 .japan-lead {
@@ -50,8 +51,8 @@
 .japan-facts {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  border-top: 1px solid rgba(255, 255, 255, 0.16);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  border-top: 1px solid rgb(0, 0, 0);
+  border-bottom: 1px solid rgb(0, 0, 0);
 }
 
 .japan-facts div {
@@ -61,12 +62,13 @@
 
 .japan-facts dt {
   margin-bottom: 10px;
-  color: #aab4bd;
+  color: #1B1B1B;
   font-size: 13px;
 }
 
 .japan-facts dd {
   font-size: 16px;
+  color: #aab4bd;
   line-height: 1.5;
 }
 
@@ -82,6 +84,7 @@
 .japan-section h2 {
   margin-bottom: 14px;
   font-size: clamp(24px, 4vw, 32px);
+  color: black;
   line-height: 1.2;
 }
 
@@ -93,8 +96,8 @@
 
 @media (max-width: 700px) {
   .japan-content {
-    width: min(100% - 32px, 920px);
-    padding-top: 104px;
+    width: min(100% - 32px, 90%);
+    padding-top: 80px;
   }
 
   .japan-intro {
@@ -112,4 +115,10 @@
   .japan-facts div {
     min-height: 92px;
   }
+}
+
+.angka {
+  color: #BA2636;
+  letter-spacing: 4px;
+  font-size: 12px;
 }
