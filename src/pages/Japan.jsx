@@ -1,95 +1,186 @@
+import { useState } from "react";
 import { NavLink } from "react-router-dom";
-import {
-  FiArrowLeft,
-  FiCompass,
-  FiHome,
-  FiInfo,
-  FiRepeat,
-} from "react-icons/fi";
+import { FiArrowLeft, FiChevronLeft, FiChevronRight } from "react-icons/fi";
+import asakusaImage from "../assets/Japan/Asakusa.jpg";
+import glicoManImage from "../assets/Japan/Glico-Man.jpg";
+import kyotoImage from "../assets/Japan/Kyoto.jpg";
+import mountFujiImage from "../assets/Japan/Mount-Fuji.jpg";
+import shibuyaImage from "../assets/Japan/Shibuya-Crossing.jpg";
+import { SakuraRain } from "sakura-rain/react";
 import "../styles/Japan.css";
 
 function Japan() {
+  const [summaryElement, setSummaryElement] = useState(null);
+  const landmarks = [
+    {
+      name: "Mount Fuji",
+      place: "Honshu",
+      src: mountFujiImage,
+      alt: "Mount Fuji with cherry blossoms in the foreground",
+      description:
+        "Mount Fuji is Japan's highest mountain and one of its most recognizable landmarks. Its snow-capped peak has inspired artists and travelers for centuries, while the surrounding Fuji Five Lakes region offers scenic views, walking trails, and access to nearby shrines. The mountain is especially popular to climb during the summer season.",
+    },
+    {
+      name: "Senso-ji Temple",
+      place: "Asakusa, Tokyo",
+      src: asakusaImage,
+      alt: "Illuminated five-story pagoda at Senso-ji Temple in Asakusa",
+      description:
+        "Senso-ji is Tokyo's oldest Buddhist temple and a major landmark in the historic Asakusa district. Its grounds include the striking five-story pagoda, temple halls, and Nakamise-dori, a shopping street leading toward the main entrance. The neighborhood offers a glimpse of traditional Tokyo alongside the energy of the modern city.",
+    },
+    {
+      name: "Yasaka Pagoda",
+      place: "Kyoto",
+      src: kyotoImage,
+      alt: "Yasaka Pagoda and historic streets in Kyoto",
+      description:
+        "Yasaka Pagoda rises above the preserved streets of Kyoto's Higashiyama district. The five-story pagoda is part of Hokan-ji Temple, and its silhouette has become one of the city's most recognizable views. The surrounding lanes are lined with traditional wooden buildings, small shops, and teahouses that reflect Kyoto's historic atmosphere.",
+    },
+    {
+      name: "Shibuya Crossing",
+      place: "Tokyo",
+      src: shibuyaImage,
+      alt: "Shibuya Crossing and its bright city signs in Tokyo",
+      description:
+        "Shibuya Crossing is one of Tokyo's best-known intersections, where pedestrians move through the junction from several directions whenever the traffic lights change. The surrounding streets glow with large video screens and signs, capturing the fast-paced energy of the city. Nearby, visitors can explore shops, cafes, and the Hachiko statue just outside Shibuya Station.",
+    },
+    {
+      name: "Glico Running Man",
+      place: "Osaka",
+      src: glicoManImage,
+      alt: "The famous Glico Running Man sign in Osaka",
+      description:
+        "The Glico Running Man sign is an iconic fixture above the Dotonbori canal in central Osaka. First installed in 1935, the illuminated runner has become a popular meeting point and photo spot in the lively entertainment district. Dotonbori is also known for its colorful billboards, canal-side walks, and local favorites such as takoyaki and okonomiyaki.",
+    },
+  ];
+  const [activeLandmark, setActiveLandmark] = useState(0);
+
+  const showPreviousLandmark = () => {
+    setActiveLandmark((current) =>
+      current === 0 ? landmarks.length - 1 : current - 1,
+    );
+  };
+
+  const showNextLandmark = () => {
+    setActiveLandmark((current) =>
+      current === landmarks.length - 1 ? 0 : current + 1,
+    );
+  };
+
   return (
     <div className="japan-page">
-      <main className="japan-content">
+      <section className="japan-summary" ref={setSummaryElement}>
+        {summaryElement ? (
+          <SakuraRain
+            count={195}
+            speed={1.0}
+            wind={0.35}
+            size={[20, 32]}
+            opacity={[0.45, 0.9]}
+            zIndex={15}
+            container={summaryElement}
+          />
+        ) : null}
+
         <NavLink className="japan-back-link" to="/explore">
           <FiArrowLeft aria-hidden="true" />
           Kembali ke globe
         </NavLink>
 
-        <header className="japan-intro">
-          <p className="angka">EXPLORE EAST ASIA</p>
-          <h1>
-            Japan<span>.</span>
-          </h1>
-          <p className="japan-lead">
-            An archipelago where centuries-old traditions exist side by side
-            with modern life.
-          </p>
-        </header>
+        <div className="japan-summary-inner">
+          <header className="japan-intro">
+            <p className="angka">EXPLORE EAST ASIA</p>
+            <h1>
+              Japan<span>.</span>
+            </h1>
+            <p className="japan-lead">
+              An archipelago where centuries-old traditions exist side by side
+              with modern life.
+            </p>
+          </header>
 
-        <dl className="japan-facts">
-          <div>
-            <dt>Capital City</dt>
-            <dd>Tokyo</dd>
+          <dl className="japan-facts">
+            <div>
+              <dt>Capital City</dt>
+              <dd>Tokyo</dd>
+            </div>
+            <div>
+              <dt>Language</dt>
+              <dd>Japanese</dd>
+            </div>
+            <div>
+              <dt>Region</dt>
+              <dd>East Asia</dd>
+            </div>
+            <div>
+              <dt>Major Islands</dt>
+              <dd>Honshu, Hokkaido, Kyushu, Shikoku</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <main className="japan-content">
+        <section className="japan-landmarks" aria-labelledby="japan-landmarks-title">
+          <div className="japan-landmark-copy">
+            <p className="angka">LANDMARKS</p>
+            <p className="japan-landmark-count">
+              {String(activeLandmark + 1).padStart(2, "0")} /{" "}
+              {String(landmarks.length).padStart(2, "0")}
+            </p>
+            <h2 id="japan-landmarks-title">{landmarks[activeLandmark].name}</h2>
+            <p className="japan-landmark-place">
+              {landmarks[activeLandmark].place}
+            </p>
+            <p className="japan-landmark-description">
+              {landmarks[activeLandmark].description}
+            </p>
           </div>
-          <div>
-            <dt>Language</dt>
-            <dd>Japanese</dd>
+
+          <div className="japan-landmark-gallery" aria-label="Japan landmark gallery">
+            {landmarks.map((landmark, index) => (
+              <div
+                className={`japan-landmark-slide ${
+                  index === activeLandmark ? "active" : ""
+                }`}
+                key={landmark.name}
+                aria-hidden={index !== activeLandmark}
+              >
+                <img src={landmark.src} alt={landmark.alt} />
+              </div>
+            ))}
+
+            <button
+              className="japan-landmark-button japan-landmark-button-prev"
+              type="button"
+              onClick={showPreviousLandmark}
+              aria-label="Previous landmark"
+            >
+              <FiChevronLeft aria-hidden="true" />
+            </button>
+            <button
+              className="japan-landmark-button japan-landmark-button-next"
+              type="button"
+              onClick={showNextLandmark}
+              aria-label="Next landmark"
+            >
+              <FiChevronRight aria-hidden="true" />
+            </button>
+
+            <div className="japan-landmark-dots" role="tablist" aria-label="Choose landmark">
+              {landmarks.map((landmark, index) => (
+                <button
+                  className={index === activeLandmark ? "active" : ""}
+                  type="button"
+                  key={landmark.name}
+                  onClick={() => setActiveLandmark(index)}
+                  aria-label={`Show ${landmark.name}`}
+                  aria-selected={index === activeLandmark}
+                  role="tab"
+                />
+              ))}
+            </div>
           </div>
-          <div>
-            <dt>Region</dt>
-            <dd>East Asia</dd>
-          </div>
-          <div>
-            <dt>Major Islands</dt>
-            <dd>Honshu, Hokkaido, Kyushu, Shikoku</dd>
-          </div>
-        </dl>
-
-        <section className="japan-section">
-          <p className="angka">01 — OVERVIEW</p>
-          <h2>A country with many facets</h2>
-          <p>
-            Japan is an island nation in East Asia. Its landscape diverse,
-            ranging from mountains and forests to coastal towns densely
-            populated. Each region has its own atmosphere, food, and customs the
-            local one itself.
-          </p>
-        </section>
-
-        <section className="japan-section">
-          <p className="angka">02 — LIFE & CULTURE</p>
-          <h2>Traditions in daily life</h2>
-          <p>
-            Shinto and Buddhist influences are visible in various festivals,
-            visits to temples, and celebrations of the changing of the seasons.
-            At the time Likewise, daily life in Japan is known for its
-            transportation. modern, practical design, and popular culture that
-            is enjoyed many people around the world.
-          </p>
-        </section>
-
-        <section className="japan-section">
-          <p className="angka">03 — LANGUAGE</p>
-          <h2>One language, three writing systems</h2>
-          <p>
-            Japanese is typically written with a combination of kanji, hiragana,
-            and katakana. Hiragana and katakana have different functions, while
-            kanji is used for many words and meanings. In various regions, you
-            can also find local dialects and expressions.
-          </p>
-        </section>
-
-        <section className="japan-section">
-          <p className="angka">04 — FROM REGION TO REGION</p>
-          <h2>Experience that changes with the seasons</h2>
-          <p>
-            From the snowy winters of Hokkaido to a subtropical climate Okinawa,
-            natural conditions also shape local life. Seasons cherry blossoms,
-            summer festivals, autumn foliage, and seasonal snow bring unique
-            characteristics to each time of the year.
-          </p>
         </section>
       </main>
     </div>
