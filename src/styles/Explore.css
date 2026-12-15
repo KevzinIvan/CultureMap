@@ -1,4 +1,3 @@
-
 .explore-page {
   min-height: 100vh;
   background: #101820;
@@ -30,6 +29,31 @@
 .explore-heading p:not(.eyebrow) {
   color: #aab4bd;
   font-size: 15px;
+}
+
+.continent-back-button {
+  border: 1px solid rgba(196, 243, 106, 0.55);
+  border-radius: 999px;
+  padding: 9px 16px;
+  background: rgba(24, 38, 48, 0.9);
+  color: #f5f1e8;
+  cursor: pointer;
+  font: inherit;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.continent-back-button:hover {
+  background: #C4F36A;
+  color: #101820;
+}
+
+.continent-back-button:focus-visible {
+  outline: 2px solid #f5f1e8;
+  outline-offset: 3px;
+}
+
+.continent-back-button {
+  margin-top: 12px;
 }
 
 .explore-globe {

@@ -1,6 +1,7 @@
 
 import Globe from 'react-globe.gl'
 import { useRef } from 'react'
+import continents from '../data/continents'
 
 const countries = [
   {
@@ -8,6 +9,7 @@ const countries = [
     description: "Japan is an island nation in East Asia, made up of thousands of islands. Shinto and Buddhist traditions influence its festivals, shrines, and seasonal rituals, while cities like Tokyo showcase modern life. Each region has its own food and customs, from Hokkaido's snowy landscapes to Okinawa's subtropical culture.",
     language: 'Japanese',
     writingSystem: 'Kanji, Hiragana, Katakana',
+    continent: 'Asia',
     region: 'East Asia',
     lat: 36.2048,
     lng: 138.2529,
@@ -17,6 +19,7 @@ const countries = [
     description: 'South Korea brings together historic palaces, Buddhist temples, and lively modern cities such as Seoul. Korean is the main language, and family traditions, seasonal holidays, and shared meals remain important. Its popular culture, including music, film, and television, has also reached audiences around the world.',
     language: 'Korean',
     writingSystem: 'Hangul',
+    continent: 'Asia',
     region: 'East Asia',
     lat: 35.9078,
     lng: 127.7669,
@@ -26,6 +29,7 @@ const countries = [
     description: 'China is home to many ethnic groups, languages, and regional cuisines. Its long history can be seen in classical literature, traditional arts, historic landmarks, and festivals such as Lunar New Year. Customs and everyday life vary greatly between its provinces, cities, and rural communities.',
     language: 'Mandarin Chinese',
     writingSystem: 'Chinese characters (Hanzi)',
+    continent: 'Asia',
     region: 'East Asia',
     lat: 35.8617,
     lng: 104.1954,
@@ -35,6 +39,7 @@ const countries = [
     description: 'Indonesia is an archipelago of more than 17,000 islands, with hundreds of local languages and a rich mix of traditions. Batik, gamelan music, and regional dances reflect its varied heritage. Customs and cuisine differ from island to island, shaped by local histories and many cultural influences.',
     language: 'Indonesian',
     writingSystem: 'Latin alphabet',
+    continent: 'Asia',
     region: 'Southeast Asia',
     lat: -0.7893,
     lng: 113.9213,
@@ -44,19 +49,66 @@ const countries = [
     description: "France's regions each have distinct traditions, landscapes, and cuisine, from Brittany and Normandy to Provence and Alsace. French is the official language, alongside several regional languages. The country is known for its architecture, literature, visual arts, local markets, and food culture.",
     language: 'French',
     writingSystem: 'Latin alphabet',
+    continent: 'Europe',
     region: 'Western Europe',
     lat: 46.2276,
     lng: 2.2137,
   },
+  {
+    name: 'Australia',
+    description: "Australia is a continent-sized nation with vast deserts, tropical rainforests, and coastlines, home to diverse Indigenous cultures and multicultural communities. Rock art, storytelling, and contemporary music reflect its varied heritage. Landscapes and lifestyles differ from state to state, shaped by ancient traditions and global influences.",
+    language: 'English (Australian English)',
+    writingSystem: 'Latin alphabet',
+    continent: 'Oceania',
+    region: 'Oceania',
+    lat: -25.2744,
+    lng: 133.7751,
+  },
+  {
+    name: 'America',
+    description: "The America features vast geographic and cultural diversity across its regions, from New England and the Deep South to the Midwest and Pacific Northwest. English is the most widely spoken language, alongside Spanish and hundreds of other languages. The country is known for its global influence in film, music, and literature, iconic national parks, technological innovation, and varied regional cuisines.",
+    language: 'English (American English)',
+    writingSystem: 'Latin alphabet',
+    continent: 'North America',
+    region: 'North America',
+    lat: 37.0902,
+    lng: -95.7129,
+  },
+  {
+    name: 'Morocco',
+    description: "Morocco blends Arab, Amazigh (Berber), and European influences across its diverse landscapes, from the Atlas Mountains and Sahara Desert to the Atlantic and Mediterranean coasts. Arabic and Amazigh are the official languages, while French is widely spoken. The country is known for its historic medinas, intricate architecture, vibrant souks (markets), traditional crafts, and rich cuisine.",
+    language: 'Arabic, Amazigh (Berber)',
+    writingSystem: 'Arabic script, Tifinagh, Latin alphabet',
+    continent: 'Africa',
+    region: 'North Africa',
+    lat: 31.7917,
+    lng: -7.0926,
+  },
+  {
+    name: 'Brazil',
+    description: "Brazil spans vast landscapes from the Amazon rainforest and Pantanal wetlands to Atlantic beaches and vibrant metropolises. Portuguese is the official language, spoken alongside numerous Indigenous and immigrant languages. The country is known for its dynamic music and dance traditions like samba and bossa nova, Carnival celebrations, football culture, and diverse regional cuisine.",
+    language: 'Portuguese',
+    writingSystem: 'Latin alphabet',
+    continent: 'South America',
+    region: 'South America',
+    lat: -14.235,
+    lng: -51.9253,
+  },
+
 ]
 
 function GlobeView({
   width = 600,
   height = 600,
   interactive = false,
+  selectedContinent,
+  onContinentClick,
   onCountryClick,
 }) {
   const globeEl = useRef(null)
+  const markers = selectedContinent
+    ? countries.filter((country) => country.continent === selectedContinent)
+    : continents
 
   return (
     <Globe
@@ -91,12 +143,12 @@ function GlobeView({
         }, 0)
       }}
 
-      htmlElementsData={countries}
+      htmlElementsData={markers}
       htmlLat="lat"
       htmlLng="lng"
       htmlAltitude={0.015}
 
-      htmlElement={(country) => {
+      htmlElement={(item) => {
         const marker = document.createElement('div')
 
         marker.style.pointerEvents = interactive ? 'auto' : 'none'
@@ -105,7 +157,11 @@ function GlobeView({
           marker.style.cursor = 'pointer'
 
           marker.addEventListener('click', () => {
-            onCountryClick?.(country)
+            if (selectedContinent) {
+              onCountryClick?.(item)
+            } else {
+              onContinentClick?.(item.name)
+            }
           })
         }
 
@@ -131,7 +187,7 @@ function GlobeView({
         dot.style.boxShadow = '0 0 8px rgba(196, 243, 106, 0.7)'
 
         const name = document.createElement('span')
-        name.textContent = country.name
+        name.textContent = item.name
 
         content.append(dot, name)
         marker.append(content)
