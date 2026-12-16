@@ -1,11 +1,15 @@
 import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
-import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
-import dangoImage from "../../assets/Japan/Cuisine/dango.jpg";
-import gyudonImage from "../../assets/Japan/Cuisine/gyudon.jpg";
-import ramenImage from "../../assets/Japan/Cuisine/ramen.jpg";
-import sobaImage from "../../assets/Japan/Cuisine/soba.jpg";
-import sushiImage from "../../assets/Japan/Cuisine/sushi.jpg";
+import {
+  FiBookOpen,
+  FiChevronLeft,
+  FiChevronRight,
+} from "react-icons/fi";
+import dangoImage from "../../assets/Japan/Cuisine/dango.webp";
+import gyudonImage from "../../assets/Japan/Cuisine/gyudon.webp";
+import ramenImage from "../../assets/Japan/Cuisine/ramen.webp";
+import sobaImage from "../../assets/Japan/Cuisine/soba.webp";
+import sushiImage from "../../assets/Japan/Cuisine/sushi.webp";
 import "../../styles/japan/Japan-carousel.css";
 import "../../styles/japan/Japan-cuisine.css";
 
@@ -61,7 +65,12 @@ function JapanCuisine() {
               key={dish.id}
               aria-hidden={index !== activeCuisine}
             >
-              <img src={dish.src} alt={t(`japan.cuisine.${dish.id}.alt`)} />
+              <img
+                src={dish.src}
+                alt={t(`japan.cuisine.${dish.id}.alt`)}
+                loading="lazy"
+                decoding="async"
+              />
             </div>
           ))}
         </div>
@@ -101,6 +110,17 @@ function JapanCuisine() {
         <p className="japan-cuisine-description">
           {t(`japan.cuisine.${currentCuisine.id}.description`)}
         </p>
+        <div className="japan-cuisine-recipe">
+          <FiBookOpen aria-hidden="true" />
+          <div>
+            <p className="japan-cuisine-recipe-label">
+              {t("common.shortRecipe")}
+            </p>
+            <p className="japan-cuisine-recipe-text">
+              {t(`japan.cuisine.${currentCuisine.id}.recipe`)}
+            </p>
+          </div>
+        </div>
       </div>
     </section>
   );

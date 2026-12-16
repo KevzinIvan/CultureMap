@@ -12,9 +12,9 @@
 }
 
 .japan-cuisine-copy > .angka {
-  font-size: 14px;
-  font-weight: 600;
-  letter-spacing: 3px;
+  font-size: clamp(20px, 2.4vw, 32px);
+  font-weight: 700;
+  letter-spacing: -0.5px;
 }
 
 .japan-cuisine-count {
@@ -46,6 +46,39 @@
   color: #737c82;
   font-size: 22px;
   line-height: 1.75;
+}
+
+.japan-cuisine-recipe {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 24px;
+  padding: 16px;
+  border-radius: 8px;
+  background: #f3f3f1;
+  color: #737c82;
+}
+
+.japan-cuisine-recipe > svg {
+  flex: 0 0 auto;
+  margin-top: 3px;
+  color: #ba2636;
+  font-size: 20px;
+}
+
+.japan-cuisine-recipe-label {
+  margin: 0 0 6px;
+  color: #ba2636;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.japan-cuisine-recipe-text {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.65;
 }
 
 .japan-cuisine-gallery {

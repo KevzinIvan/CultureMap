@@ -5,8 +5,10 @@
     "pageTools": "Japan page tools",
     "switchToEnglish": "Switch to English",
     "switchToIndonesian": "Switch to Indonesian",
+    "japanHome": "Home",
     "dialects": "Dialects",
     "quiz": "Quiz",
+    "shortRecipe": "Quick recipe",
     "landmarkGallery": "Japan landmark gallery",
     "previousLandmark": "Previous landmark",
     "nextLandmark": "Next landmark",
@@ -40,39 +42,143 @@
         "value": "Honshu, Hokkaido, Kyushu, Shikoku"
       }
     },
+    "dialects": {
+      "eyebrow": "LANGUAGE ACROSS JAPAN",
+      "title": "Japanese Dialects",
+      "intro": "Explore regional expressions from across Japan. These are a few examples. Pronunciation and wording can vary from town to town.",
+      "listLabel": "Japanese dialects by region",
+      "listTitle": "Browse by region",
+      "groups": {
+        "north": "Northern Japan",
+        "central": "Central Japan",
+        "west": "Western Japan",
+        "south": "Southern Japan"
+      },
+      "exampleTitle": "A phrase you might hear",
+      "listen": "Listen to pronunciation",
+      "pronunciationLabel": "Pronunciation guide",
+      "standardLabel": "Standard Japanese",
+      "meaningLabel": "Meaning",
+      "usageLabel": "Usage",
+      "note": "Dialect expressions are informal examples. Usage can differ by age, situation, and local area.",
+      "items": {
+        "hokkaido": {
+          "name": "Hokkaido dialect",
+          "area": "Hokkaido",
+          "description": "Hokkaido speech has been shaped by migration from different parts of Japan, so it shares many features with standard Japanese while also having local words and expressions.",
+          "phrase": "なまら寒い",
+          "reading": "Namara samui",
+          "pronunciationGuide": "Say each beat evenly: na-ma-ra sa-mu-i. Keep every vowel clear, without strong word stress.",
+          "standard": "とても寒い",
+          "meaning": "It is very cold.",
+          "usage": "なまら is a casual intensifier used before adjectives."
+        },
+        "tohoku": {
+          "name": "Tohoku dialects",
+          "area": "Tohoku, northern Honshu",
+          "description": "Tohoku includes many local varieties. The short expression “んだ” is commonly used in parts of the region to agree or confirm something.",
+          "phrase": "んだ",
+          "reading": "Nda",
+          "pronunciationGuide": "Begin with a short nasal n, then say da. Do not add a vowel between them.",
+          "standard": "そうです",
+          "meaning": "That's right.",
+          "usage": "A casual expression of agreement. Usage varies across Tohoku."
+        },
+        "nagoya": {
+          "name": "Nagoya dialect",
+          "area": "Nagoya, Aichi",
+          "description": "Nagoya-ben is part of the wider Chubu dialect area. “でら” is a familiar local intensifier, often used to mean “very” in casual speech.",
+          "phrase": "でらうまい",
+          "reading": "Dera umai",
+          "pronunciationGuide": "Say de-ra u-ma-i, keeping the a and u sounds distinct.",
+          "standard": "とてもおいしい",
+          "meaning": "It's very tasty.",
+          "usage": "でら informally intensifies the description that follows."
+        },
+        "kansai": {
+          "name": "Kansai dialects",
+          "area": "Osaka, Kyoto, and the Kansai region",
+          "description": "Kansai-ben refers to a group of related varieties, including Osaka and Kyoto speech. Its rhythm and vocabulary are distinctive, though expressions differ across the region.",
+          "phrase": "めっちゃ好きやねん",
+          "reading": "Meccha suki yanen",
+          "pronunciationGuide": "Say mec-cha su-ki ya-nen, pausing briefly before the doubled ch.",
+          "standard": "とても好きです",
+          "meaning": "I really like it.",
+          "usage": "A casual way to express strong liking. やねん is a Kansai-style ending."
+        },
+        "hakata": {
+          "name": "Hakata dialect",
+          "area": "Fukuoka, Kyushu",
+          "description": "Hakata-ben is a well-known variety spoken in and around Fukuoka. Its sentence endings and local expressions give it a recognizable sound.",
+          "phrase": "好いとーよ",
+          "reading": "Suito-yo",
+          "pronunciationGuide": "Say su-i-tō-yo and hold the o in tō slightly longer.",
+          "standard": "好きだよ",
+          "meaning": "I like you.",
+          "usage": "An affectionate, informal way to say you like someone. とー is held longer."
+        }
+      }
+    },
     "sections": {
-      "landmarks": "LANDMARKS",
-      "cuisine": "CUISINE",
-      "festivals": "FESTIVALS"
+      "landmarks": "名所 — Landmarks",
+      "cuisine": "料理 — Cuisine",
+      "festivals": "祭り — Festivals"
+    },
+    "seasons": {
+      "eyebrow": "JAPAN THROUGH THE YEAR",
+      "title": "A country of four seasons",
+      "note": "Each season brings a different landscape and local traditions. Timing and weather vary across Japan.",
+      "items": {
+        "spring": {
+          "name": "Spring",
+          "period": "March – May",
+          "description": "Cherry blossoms draw visitors to parks and riversides, while hanami picnics celebrate the brief bloom."
+        },
+        "summer": {
+          "name": "Summer",
+          "period": "June – August",
+          "description": "Warm days bring lively matsuri, outdoor food stalls, fireworks, and seasonal celebrations across the country."
+        },
+        "autumn": {
+          "name": "Autumn",
+          "period": "September – November",
+          "description": "Maple and ginkgo leaves turn vivid colors, making gardens, temple grounds, and mountain trails popular destinations."
+        },
+        "winter": {
+          "name": "Winter",
+          "period": "December – February",
+          "description": "Snow transforms northern and mountain regions, where visitors enjoy winter scenery, ski areas, and hot springs."
+        }
+      }
     },
     "landmarks": {
       "mountFuji": {
         "name": "Mount Fuji",
-        "place": "Honshu",
+        "place": "Yamanashi & Shizuoka",
         "alt": "Mount Fuji with cherry blossoms in the foreground",
         "description": "Mount Fuji is Japan's highest mountain and one of its most recognizable landmarks. Its snow-capped peak has inspired artists and travelers for centuries, while the surrounding Fuji Five Lakes region offers scenic views, walking trails, and access to nearby shrines. The mountain is especially popular to climb during the summer season."
       },
       "sensoji": {
         "name": "Senso-ji Temple",
-        "place": "Asakusa, Tokyo",
+        "place": "Tokyo, Asakusa",
         "alt": "Illuminated five-story pagoda at Senso-ji Temple in Asakusa",
         "description": "Senso-ji is Tokyo's oldest Buddhist temple and a major landmark in the historic Asakusa district. Its grounds include the striking five-story pagoda, temple halls, and Nakamise-dori, a shopping street leading toward the main entrance. The neighborhood offers a glimpse of traditional Tokyo alongside the energy of the modern city."
       },
       "yasakaPagoda": {
         "name": "Yasaka Pagoda",
-        "place": "Kyoto",
+        "place": "Kyoto, Higashiyama",
         "alt": "Yasaka Pagoda and historic streets in Kyoto",
         "description": "Yasaka Pagoda rises above the preserved streets of Kyoto's Higashiyama district. The five-story pagoda is part of Hokan-ji Temple, and its silhouette has become one of the city's most recognizable views. The surrounding lanes are lined with traditional wooden buildings, small shops, and teahouses that reflect Kyoto's historic atmosphere."
       },
       "shibuyaCrossing": {
         "name": "Shibuya Crossing",
-        "place": "Tokyo",
+        "place": "Tokyo, Shibuya",
         "alt": "Shibuya Crossing and its bright city signs in Tokyo",
         "description": "Shibuya Crossing is one of Tokyo's best-known intersections, where pedestrians move through the junction from several directions whenever the traffic lights change. The surrounding streets glow with large video screens and signs, capturing the fast-paced energy of the city. Nearby, visitors can explore shops, cafes, and the Hachiko statue just outside Shibuya Station."
       },
       "glicoRunningMan": {
         "name": "Glico Running Man",
-        "place": "Osaka",
+        "place": "Osaka, Dotonbori",
         "alt": "The famous Glico Running Man sign in Osaka",
         "description": "The Glico Running Man sign is an iconic fixture above the Dotonbori canal in central Osaka. First installed in 1935, the illuminated runner has become a popular meeting point and photo spot in the lively entertainment district. Dotonbori is also known for its colorful billboards, canal-side walks, and local favorites such as takoyaki and okonomiyaki."
       }
@@ -82,31 +188,36 @@
         "name": "Sushi",
         "type": "Vinegared rice and seasonal toppings",
         "alt": "Japanese sushi served with fresh toppings",
-        "description": "Sushi pairs vinegared rice with ingredients such as seafood, vegetables, and egg. From nigiri to maki rolls, its flavors and presentation vary by region and season."
+        "description": "Sushi pairs vinegared rice with ingredients such as seafood, vegetables, and egg. From nigiri to maki rolls, its flavors and presentation vary by region and season.",
+        "recipe": "Season cooked rice with rice vinegar, sugar, and salt. Shape it by hand or spread it over nori, then add your choice of fish or vegetables."
       },
       "ramen": {
         "name": "Ramen",
         "type": "Noodles in a savory broth",
         "alt": "A bowl of Japanese ramen with toppings",
-        "description": "Ramen brings wheat noodles together with a richly flavored broth and toppings such as sliced pork, egg, and scallions. Broths and styles differ across Japan, making it a dish with many regional variations."
+        "description": "Ramen brings wheat noodles together with a richly flavored broth and toppings such as sliced pork, egg, and scallions. Broths and styles differ across Japan, making it a dish with many regional variations.",
+        "recipe": "Cook ramen noodles separately. Pour hot broth over them and finish with sliced pork, a soft-boiled egg, and scallions."
       },
       "soba": {
         "name": "Soba",
         "type": "Buckwheat noodles",
         "alt": "Japanese soba noodles ready to serve",
-        "description": "Made with buckwheat flour, soba has a distinctive nutty flavor. It can be served chilled with a dipping sauce or warm in a light broth, so it is enjoyed throughout the year."
+        "description": "Made with buckwheat flour, soba has a distinctive nutty flavor. It can be served chilled with a dipping sauce or warm in a light broth, so it is enjoyed throughout the year.",
+        "recipe": "Boil soba until just tender, then rinse in cold water for a chilled serving. Serve with a soy-based dipping sauce or warm broth."
       },
       "gyudon": {
         "name": "Gyudon",
         "type": "A comforting rice bowl",
         "alt": "Gyudon beef and onion rice bowl",
-        "description": "Gyudon is a hearty bowl of rice topped with thinly sliced beef and onions simmered in a lightly sweet, savory sauce. It is a familiar everyday meal found across Japan."
+        "description": "Gyudon is a hearty bowl of rice topped with thinly sliced beef and onions simmered in a lightly sweet, savory sauce. It is a familiar everyday meal found across Japan.",
+        "recipe": "Simmer thinly sliced beef and onions in a sauce of soy, mirin, and dashi. Spoon over steamed rice and add pickled ginger if you like."
       },
       "dango": {
         "name": "Dango",
         "type": "Sweet rice dumplings",
         "alt": "Japanese dango rice dumplings on skewers",
-        "description": "Dango are chewy dumplings made from rice flour, often served on skewers. They come with different toppings and are especially associated with seasonal gatherings and enjoying the changing scenery."
+        "description": "Dango are chewy dumplings made from rice flour, often served on skewers. They come with different toppings and are especially associated with seasonal gatherings and enjoying the changing scenery.",
+        "recipe": "Mix rice flour with water into a soft dough, roll into small balls, and boil until they float. Skewer and serve with a sweet soy glaze."
       }
     },
     "festivals": {

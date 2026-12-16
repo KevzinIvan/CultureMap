@@ -3,6 +3,7 @@ import { NavLink } from "react-router-dom";
 import {
   FiArrowLeft,
   FiHelpCircle,
+  FiHome,
   FiMessageSquare,
 } from "react-icons/fi";
 import { MdOutlineTranslate } from "react-icons/md";
@@ -19,6 +20,10 @@ function JapanNavbar() {
       </NavLink>
 
       <nav className="japan-quick-nav" aria-label={t("common.pageTools")}>
+        <NavLink className="japan-tool-link" to="/country/japan">
+          <FiHome aria-hidden="true" />
+          <span>{t("common.japanHome")}</span>
+        </NavLink>
         <NavLink className="japan-tool-link" to="/dialects">
           <FiMessageSquare aria-hidden="true" />
           <span>{t("common.dialects")}</span>

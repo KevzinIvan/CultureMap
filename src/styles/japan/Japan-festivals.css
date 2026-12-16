@@ -8,9 +8,9 @@
 }
 
 .japan-festival-heading > .angka {
-  font-size: 14px;
-  font-weight: 600;
-  letter-spacing: 3px;
+  font-size: clamp(20px, 2.4vw, 32px);
+  font-weight: 700;
+  letter-spacing: -0.5px;
 }
 
 .japan-festival-media {

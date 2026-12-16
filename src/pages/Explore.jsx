@@ -1,19 +1,20 @@
 
-import { useState } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import { NavLink, useNavigate } from 'react-router-dom'
 import { FiChevronRight, FiHome, FiCompass, FiRepeat, FiInfo } from 'react-icons/fi'
-import GlobeView from '../components/Globe'
-import australiaImage from '../assets/Australia.jpg'
-import japanImage from '../assets/Japan.jpg'
-import chinaImage from '../assets/China.jpg'
-import koreaImage from '../assets/Korea.jpg'
-import americaImage from '../assets/America.jpg'
-import franceImage from '../assets/France.jpg'
-import indonesiaImage from '../assets/Indonesia.jpg'
-import moroccoImage from '../assets/Morocco.jpg'
-import brazilImage from '../assets/Brazil.jpg'
+import australiaImage from '../assets/Australia.webp'
+import japanImage from '../assets/Japan.webp'
+import chinaImage from '../assets/China.webp'
+import koreaImage from '../assets/Korea.webp'
+import americaImage from '../assets/America.webp'
+import franceImage from '../assets/France.webp'
+import indonesiaImage from '../assets/Indonesia.webp'
+import moroccoImage from '../assets/Morocco.webp'
+import brazilImage from '../assets/Brazil.webp'
 import '../styles/Explore.css'
 import '../styles/CountrySidebar.css'
+
+const GlobeView = lazy(() => import('../components/Globe'))
 
 const countryImages = {
   Australia: australiaImage,
@@ -71,14 +72,16 @@ function Explore() {
         </div>
 
         <div className="explore-globe">
-          <GlobeView
-            width={850}
-            height={700}
-            interactive={true}
-            selectedContinent={selectedContinent}
-            onContinentClick={setSelectedContinent}
-            onCountryClick={setSelectedCountry}
-          />
+          <Suspense fallback={null}>
+            <GlobeView
+              width={850}
+              height={700}
+              interactive={true}
+              selectedContinent={selectedContinent}
+              onContinentClick={setSelectedContinent}
+              onCountryClick={setSelectedCountry}
+            />
+          </Suspense>
         </div>
 
         {selectedCountry && (
@@ -89,6 +92,8 @@ function Explore() {
                   className="country-preview-image"
                   src={selectedCountryImage}
                   alt={`${selectedCountry.name} landscape`}
+                  loading="lazy"
+                  decoding="async"
                 />
               ) : (
                 <div

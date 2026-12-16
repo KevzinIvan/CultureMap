@@ -66,9 +66,17 @@
 
 .japan-navbar .japan-back-link:hover,
 .japan-navbar .japan-language-switch button:hover,
-.japan-navbar .japan-tool-link:hover,
+.japan-navbar .japan-tool-link:hover {
+  color: #c8cdd1;
+}
+
 .japan-navbar :focus-visible {
   color: #ba2636;
+}
+
+.japan-navbar .japan-tool-link[aria-current="page"] {
+  color: #ba2636;
+  font-weight: 700;
 }
 
 .japan-navbar :focus-visible {

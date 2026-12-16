@@ -1,11 +1,14 @@
 
+import { lazy, Suspense } from 'react'
 import { BrowserRouter, Routes, Route, NavLink } from 'react-router-dom'
 import { FiHome, FiCompass, FiRepeat, FiInfo, FiArrowRight } from 'react-icons/fi'
 import '../styles/App.css'
 import '../styles/Home.css'
-import GlobeView from '../components/Globe'
-import Explore from './Explore'
-import Japan from './japan/Japan'
+
+const GlobeView = lazy(() => import('../components/Globe'))
+const Explore = lazy(() => import('./Explore'))
+const Japan = lazy(() => import('./japan/Japan'))
+const JapanDialects = lazy(() => import('./japan/JapanDialects'))
 
 function Home() {
   return (
@@ -43,7 +46,9 @@ function Home() {
         </div>
 
         <div className="globe-container">
-          <GlobeView />
+          <Suspense fallback={null}>
+            <GlobeView />
+          </Suspense>
         </div>
       </main>
     </div>
@@ -53,11 +58,14 @@ function Home() {
 function App() {
   return (
     <BrowserRouter>
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/explore" element={<Explore />} />
-        <Route path="/country/japan" element={<Japan />} />
-      </Routes>
+      <Suspense fallback={null}>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/explore" element={<Explore />} />
+          <Route path="/country/japan" element={<Japan />} />
+          <Route path="/dialects" element={<JapanDialects />} />
+        </Routes>
+      </Suspense>
     </BrowserRouter>
   )
 }

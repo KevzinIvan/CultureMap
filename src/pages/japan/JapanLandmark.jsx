@@ -1,11 +1,15 @@
 import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
-import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
-import asakusaImage from "../../assets/Japan/Landmarks/Asakusa.jpg";
-import glicoManImage from "../../assets/Japan/Landmarks/Glico-Man.jpg";
-import kyotoImage from "../../assets/Japan/Landmarks/Kyoto.jpg";
-import mountFujiImage from "../../assets/Japan/Landmarks/Mount-Fuji.jpg";
-import shibuyaImage from "../../assets/Japan/Landmarks/Shibuya-Crossing.jpg";
+import {
+  FiChevronLeft,
+  FiChevronRight,
+  FiMapPin,
+} from "react-icons/fi";
+import asakusaImage from "../../assets/Japan/Landmarks/Asakusa.webp";
+import glicoManImage from "../../assets/Japan/Landmarks/Glico-Man.webp";
+import kyotoImage from "../../assets/Japan/Landmarks/Kyoto.webp";
+import mountFujiImage from "../../assets/Japan/Landmarks/Mount-Fuji.webp";
+import shibuyaImage from "../../assets/Japan/Landmarks/Shibuya-Crossing.webp";
 import "../../styles/japan/Japan-carousel.css";
 import "../../styles/japan/Japan-landmarks.css";
 
@@ -58,11 +62,12 @@ function JapanLandmark() {
         <h2 id="japan-landmarks-title">
           {t(`japan.landmarks.${currentLandmark.id}.name`)}
         </h2>
-        <p className="japan-landmark-place">
-          {t(`japan.landmarks.${currentLandmark.id}.place`)}
-        </p>
         <p className="japan-landmark-description">
           {t(`japan.landmarks.${currentLandmark.id}.description`)}
+        </p>
+        <p className="japan-landmark-place">
+          <FiMapPin aria-hidden="true" />
+          <span>{t(`japan.landmarks.${currentLandmark.id}.place`)}</span>
         </p>
       </div>
 
@@ -84,6 +89,8 @@ function JapanLandmark() {
               <img
                 src={landmark.src}
                 alt={t(`japan.landmarks.${landmark.id}.alt`)}
+                loading="lazy"
+                decoding="async"
               />
             </div>
           ))}

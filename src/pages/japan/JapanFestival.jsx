@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
-import aomoriImage from "../../assets/Japan/Festival/AomoriNebutaMatsuri.jpg";
-import gionImage from "../../assets/Japan/Festival/GionMatsuri.jpg";
-import sanjaImage from "../../assets/Japan/Festival/SanjaMatsuri.jpg";
-import tenjinImage from "../../assets/Japan/Festival/TenjinMatsuri.jpg";
+import aomoriImage from "../../assets/Japan/Festival/AomoriNebutaMatsuri.webp";
+import gionImage from "../../assets/Japan/Festival/GionMatsuri.webp";
+import sanjaImage from "../../assets/Japan/Festival/SanjaMatsuri.webp";
+import tenjinImage from "../../assets/Japan/Festival/TenjinMatsuri.webp";
 import "../../styles/japan/Japan-festivals.css";
 
 const festivals = [
@@ -66,10 +66,14 @@ function JapanFestival() {
                 tabIndex={Math.abs(position) > 1 ? -1 : undefined}
                 onClick={() => setActiveFestival(index)}
               >
-                <img
-                  src={festival.src}
-                  alt={t(`japan.festivals.${festival.id}.alt`)}
-                />
+                {Math.abs(position) <= 1 ? (
+                  <img
+                    src={festival.src}
+                    alt={t(`japan.festivals.${festival.id}.alt`)}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                ) : null}
               </button>
             );
           })}

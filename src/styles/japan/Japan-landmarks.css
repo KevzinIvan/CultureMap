@@ -11,9 +11,9 @@
 }
 
 .japan-landmark-copy > .angka {
-  font-size: 14px;
-  font-weight: 600;
-  letter-spacing: 3px;
+  font-size: clamp(20px, 2.4vw, 32px);
+  font-weight: 700;
+  letter-spacing: -0.5px;
 }
 
 .japan-landmark-count {
@@ -32,11 +32,20 @@
 }
 
 .japan-landmark-place {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
   color: #ba2636;
-  font-size: 14px;
+  font-size: 17px;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 2px;
+  letter-spacing: 1px;
+}
+
+.japan-landmark-place svg {
+  flex: 0 0 auto;
+  font-size: 20px;
 }
 
 .japan-landmark-description {
