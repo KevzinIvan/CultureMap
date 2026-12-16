@@ -1,69 +1,59 @@
 # CultureMap
 
-CultureMap adalah situs web interaktif untuk menjelajahi budaya, bahasa, tradisi, dan karakter regional dari berbagai negara melalui tampilan globe digital.
+CultureMap adalah situs web interaktif untuk menjelajahi budaya, bahasa, tradisi, dan karakter regional melalui globe digital.
 
-## Fitur Utama
+## Fitur
 
-- Globe interaktif dengan rotasi dan kontrol zoom.
-- Pemilihan benua untuk mempersempit marker negara.
-- Informasi singkat tentang bahasa, sistem tulisan, kawasan, dan budaya negara.
-- Gambar pratinjau untuk setiap negara.
-- Halaman detail budaya Jepang.
-- Navigasi antarmuka berbasis React Router.
-- Tampilan responsif dengan CSS kustom.
+- Globe interaktif untuk menjelajahi benua dan memilih negara.
+- Ringkasan negara, termasuk bahasa, sistem tulisan, kawasan, dan gambar pratinjau.
+- Halaman budaya Jepang dengan informasi musim, landmark, kuliner, dan festival.
+- Halaman dialek Jepang dengan contoh ungkapan, romaji, panduan pelafalan, arti, dan konteks penggunaan.
+- Kontrol audio untuk contoh dialek; audio Hokkaido tersedia di project saat ini.
+- Halaman Jepang mendukung bahasa Inggris dan Indonesia.
+- Tampilan responsif dengan navigasi berbasis React Router.
 
 ## Negara yang Tersedia
 
-Saat ini CultureMap menyediakan data untuk:
-
-| Asia | Eropa | Afrika | Amerika | Oceania |
+| Asia | Eropa | Afrika | Amerika | Oseania |
 |---|---|---|---|---|
 | Jepang | Prancis | Maroko | Amerika Serikat | Australia |
 | Korea | | | Brasil | |
 | Tiongkok | | | | |
 | Indonesia | | | | |
 
+## Optimisasi
+
+- Aset gambar lokal menggunakan format WebP.
+- Gambar carousel dimuat saat diperlukan.
+- Halaman dan komponen Globe dimuat secara terpisah sesuai rute.
+- Animasi Sakura Rain berhenti saat bagian ringkasan Jepang tidak terlihat.
+
 ## Teknologi
 
-- React 19
-- Vite 8
+- React 19 dan Vite 8
 - React Router DOM 7
 - React Globe GL
-- React Icons
-- JavaScript (ES Modules)
-- CSS
+- i18next dan React i18next
+- React Icons dan Sakura Rain
+- JavaScript (ES Modules) dan CSS
 
 ## Prasyarat
 
-Pastikan perangkat telah memiliki:
-
-- Node.js versi 20 atau yang lebih baru
+- Node.js 20.19+ pada jalur 20.x, atau 22.12+
 - npm
 
 ## Instalasi dan Menjalankan Project
 
-Clone repository:
-
 ```bash
 git clone https://github.com/KevzinIvan/CultureMap.git
 cd CultureMap
-```
-
-Pasang dependensi:
-
-```bash
 npm install
-```
-
-Jalankan server pengembangan:
-
-```bash
 npm run dev
 ```
 
 Buka alamat lokal yang ditampilkan Vite, biasanya `http://localhost:5173`.
 
-## Script yang Tersedia
+## Script
 
 | Perintah | Fungsi |
 |---|---|
@@ -72,34 +62,41 @@ Buka alamat lokal yang ditampilkan Vite, biasanya `http://localhost:5173`.
 | `npm run preview` | Meninjau hasil build produksi |
 | `npm run lint` | Menjalankan pemeriksaan ESLint |
 
-## Rute Halaman
+## Rute
 
 | Rute | Keterangan |
 |---|---|
 | `/` | Halaman beranda |
 | `/explore` | Globe penjelajah dan pemilihan negara |
-| `/country/japan` | Halaman detail budaya Jepang |
+| `/country/japan` | Halaman budaya Jepang |
+| `/dialects` | Contoh dialek dari berbagai wilayah Jepang |
 
 ## Struktur Direktori
 
 ```text
 CultureMap/
 ├── public/
+│   └── audio/japan-dialects/  # Audio contoh dialek
 ├── src/
-│   ├── assets/         # Gambar negara dan aset visual
-│   ├── components/     # Komponen globe dan navigasi
-│   ├── data/           # Data koordinat benua
-│   ├── pages/          # Halaman Home, Explore, dan Japan
-│   ├── styles/         # Stylesheet CSS
-│   └── main.jsx        # Entry point aplikasi
+│   ├── assets/                # Gambar WebP negara dan Jepang
+│   │   └── Japan/
+│   │       ├── Cuisine/
+│   │       ├── Festival/
+│   │       ├── Landmarks/
+│   │       └── season/
+│   ├── components/            # Komponen globe dan navigasi
+│   ├── data/                  # Data koordinat benua
+│   ├── locales/               # Terjemahan Inggris dan Indonesia
+│   ├── pages/                 # Halaman aplikasi
+│   │   └── japan/             # Halaman dan komponen Jepang
+│   ├── styles/                # Stylesheet CSS
+│   └── main.jsx               # Entry point aplikasi
 ├── index.html
 ├── package.json
 └── vite.config.js
 ```
 
 ## Kontribusi
-
-Kontribusi dapat dilakukan melalui:
 
 1. Fork repository ini.
 2. Buat branch fitur, misalnya `git checkout -b fitur/nama-fitur`.
