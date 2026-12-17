@@ -6,6 +6,7 @@ import autumnImage from "../../assets/Japan/season/autumn.webp";
 import springImage from "../../assets/Japan/season/spring.webp";
 import summerImage from "../../assets/Japan/season/summer.webp";
 import winterImage from "../../assets/Japan/season/winter.webp";
+import JapanTermHighlight from "./JapanTermHighlight";
 import "../../styles/japan/Japan-seasons.css";
 
 const seasons = [
@@ -39,7 +40,9 @@ function JapanSeasons() {
             </p>
             <h3>{t(`japan.seasons.items.${id}.name`)}</h3>
             <p className="japan-season-description">
-              {t(`japan.seasons.items.${id}.description`)}
+              <JapanTermHighlight>
+                {t(`japan.seasons.items.${id}.description`)}
+              </JapanTermHighlight>
             </p>
           </article>
         ))}

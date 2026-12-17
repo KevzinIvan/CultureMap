@@ -4,7 +4,7 @@
     "languageLabel": "Select language",
     "pageTools": "Japan page tools",
     "switchToEnglish": "Switch to English",
-    "switchToIndonesian": "Switch to Indonesian",
+    "switchToJapanese": "Switch to Japanese",
     "japanHome": "Home",
     "dialects": "Dialects",
     "quiz": "Quiz",
@@ -24,6 +24,10 @@
     "eyebrow": "EXPLORE EAST ASIA",
     "title": "Japan",
     "intro": "An archipelago where centuries-old traditions exist side by side with modern life.",
+    "descriptionEyebrow": "A CLOSER LOOK AT JAPAN",
+    "descriptionTitle": "An island nation of many cultures",
+    "pageDescription": "Japan reveals a different side of itself in every region. Travel from northern landscapes to southern shores to discover local flavors, lively festivals, and traditions passed down through generations. Historic landmarks stand alongside the rhythms of modern life, giving every place its own way to tell Japan's story.",
+    "flagAlt": "Flag of Japan",
     "facts": {
       "capitalCity": {
         "label": "Capital City",
@@ -225,7 +229,7 @@
         "name": "Aomori Nebuta Matsuri",
         "place": "Aomori",
         "alt": "Illuminated Nebuta float at the Aomori festival",
-        "description": "Each summer, Aomori's streets fill with enormous illuminated floats depicting warriors, historical figures, and kabuki characters. They move through the city to Nebuta bayashi, a lively ensemble of drums, flutes, and hand cymbals, while haneto dancers jump alongside and call “Rassera.” On the festival's final evening, floats are carried by boat across Aomori Bay, followed by fireworks."
+        "description": "Each summer, Aomori's streets fill with enormous illuminated floats depicting fierce warriors, historical figures, and classic kabuki characters. They move through the city to Nebuta bayashi, a lively ensemble of drums, flutes, and hand cymbals, while energetic haneto dancers jump alongside and call out “Rassera.” On the festival's final evening, the glowing floats are carried by boat across Aomori Bay, followed by fireworks."
       },
       "gionMatsuri": {
         "name": "Gion Matsuri",
@@ -237,13 +241,19 @@
         "name": "Sanja Matsuri",
         "place": "Asakusa, Tokyo",
         "alt": "Portable shrine carried through Asakusa during Sanja Matsuri",
-        "description": "Held over the third full weekend in May, Sanja Matsuri brings hundreds of portable shrines, or mikoshi, through Asakusa. Friday's Daigyoretsu procession features people in Edo-period costumes, musicians, and performers; Saturday brings local mikoshi to the shrines for blessings; and on Sunday, the three main Asakusa Shrine mikoshi are carried through the streets. Drums, flutes, food stalls, and festival games fill the neighborhood throughout the celebration."
+        "description": "Held over the third full weekend in May, Sanja Matsuri brings hundreds of portable shrines, or mikoshi, through Asakusa. Friday's Daigyoretsu procession features locals in Edo-period costumes, traditional musicians, and performers. On Saturday, neighborhood mikoshi are brought to the shrines for blessings. On Sunday, the three main Asakusa Shrine mikoshi are carried energetically through the crowded streets. Taiko drums, flutes, food stalls, and classic festival games fill the entire neighborhood throughout the weekend celebration."
       },
       "tenjinMatsuri": {
         "name": "Tenjin Matsuri",
         "place": "Osaka",
         "alt": "Festival boat illuminated during Osaka's Tenjin Matsuri",
-        "description": "Tenjin Matsuri is centered on Osaka Tenmangu and honors Sugawara Michizane, the deity associated with learning. The festival begins with shrine and river rituals, followed by a lively land procession of portable shrines, musicians, dancers, and performers in traditional costume. On the evening of July 25, mikoshi are carried onto illuminated boats on the Okawa River; bonfires and fireworks bring the celebration to a close."
+        "description": "Tenjin Matsuri is centered on Osaka Tenmangu and honors Sugawara Michizane, the deity associated with learning. The festival begins with shrine and river rituals, followed by a lively land procession of portable shrines, musicians, dancers, and performers in traditional costume. On the evening of July 25, mikoshi are carried onto illuminated boats on the Okawa River. Bonfires and fireworks bring the celebration to a close."
+      },
+      "sumo": {
+        "name": "Sumo",
+        "place": "Tokyo",
+        "alt": "Sumo wrestlers competing in a traditional ring",
+        "description": "Sumo is Japan's national sport, with origins dating back over 1,500 years. Wrestlers compete in a circular ring, attempting to push each other out or force them to touch the ground with any part of their body other than the soles of their feet. The sport is deeply rooted in Shinto traditions and is considered a form of ritualistic performance."
       }
     }
   }

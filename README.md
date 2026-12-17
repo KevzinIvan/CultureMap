@@ -9,7 +9,7 @@ CultureMap adalah situs web interaktif untuk menjelajahi budaya, bahasa, tradisi
 - Halaman budaya Jepang dengan informasi musim, landmark, kuliner, dan festival.
 - Halaman dialek Jepang dengan contoh ungkapan, romaji, panduan pelafalan, arti, dan konteks penggunaan.
 - Kontrol audio untuk contoh dialek; audio Hokkaido tersedia di project saat ini.
-- Halaman Jepang mendukung bahasa Inggris dan Indonesia.
+- Halaman Jepang mendukung bahasa Inggris dan Jepang.
 - Tampilan responsif dengan navigasi berbasis React Router.
 
 ## Negara yang Tersedia
@@ -86,7 +86,7 @@ CultureMap/
 │   │       └── season/
 │   ├── components/            # Komponen globe dan navigasi
 │   ├── data/                  # Data koordinat benua
-│   ├── locales/               # Terjemahan Inggris dan Indonesia
+│   ├── locales/               # Terjemahan Inggris, Indonesia, dan Jepang
 │   ├── pages/                 # Halaman aplikasi
 │   │   └── japan/             # Halaman dan komponen Jepang
 │   ├── styles/                # Stylesheet CSS

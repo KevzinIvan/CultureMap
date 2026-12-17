@@ -1,8 +1,10 @@
 .japan-cuisine {
   display: grid;
-  grid-template-columns: minmax(0, 640px) minmax(260px, 1fr);
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  max-width: 1200px;
+  margin-inline: auto;
   align-items: start;
-  gap: clamp(24px, 4vw, 56px);
+  gap: clamp(40px, 6vw, 88px);
   padding: 72px 0 24px;
 }
 
@@ -44,6 +46,7 @@
   max-width: 560px;
   margin-top: 22px;
   color: #737c82;
+  text-align: justify;
   font-size: 22px;
   line-height: 1.75;
 }

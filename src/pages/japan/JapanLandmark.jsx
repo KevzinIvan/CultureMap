@@ -10,6 +10,7 @@ import glicoManImage from "../../assets/Japan/Landmarks/Glico-Man.webp";
 import kyotoImage from "../../assets/Japan/Landmarks/Kyoto.webp";
 import mountFujiImage from "../../assets/Japan/Landmarks/Mount-Fuji.webp";
 import shibuyaImage from "../../assets/Japan/Landmarks/Shibuya-Crossing.webp";
+import JapanTermHighlight from "./JapanTermHighlight";
 import "../../styles/japan/Japan-carousel.css";
 import "../../styles/japan/Japan-landmarks.css";
 
@@ -63,7 +64,9 @@ function JapanLandmark() {
           {t(`japan.landmarks.${currentLandmark.id}.name`)}
         </h2>
         <p className="japan-landmark-description">
-          {t(`japan.landmarks.${currentLandmark.id}.description`)}
+          <JapanTermHighlight>
+            {t(`japan.landmarks.${currentLandmark.id}.description`)}
+          </JapanTermHighlight>
         </p>
         <p className="japan-landmark-place">
           <FiMapPin aria-hidden="true" />

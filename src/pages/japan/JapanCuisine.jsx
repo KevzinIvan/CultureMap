@@ -10,6 +10,7 @@ import gyudonImage from "../../assets/Japan/Cuisine/gyudon.webp";
 import ramenImage from "../../assets/Japan/Cuisine/ramen.webp";
 import sobaImage from "../../assets/Japan/Cuisine/soba.webp";
 import sushiImage from "../../assets/Japan/Cuisine/sushi.webp";
+import JapanTermHighlight from "./JapanTermHighlight";
 import "../../styles/japan/Japan-carousel.css";
 import "../../styles/japan/Japan-cuisine.css";
 
@@ -105,10 +106,14 @@ function JapanCuisine() {
           {t(`japan.cuisine.${currentCuisine.id}.name`)}
         </h2>
         <p className="japan-cuisine-type">
-          {t(`japan.cuisine.${currentCuisine.id}.type`)}
+          <JapanTermHighlight>
+            {t(`japan.cuisine.${currentCuisine.id}.type`)}
+          </JapanTermHighlight>
         </p>
         <p className="japan-cuisine-description">
-          {t(`japan.cuisine.${currentCuisine.id}.description`)}
+          <JapanTermHighlight>
+            {t(`japan.cuisine.${currentCuisine.id}.description`)}
+          </JapanTermHighlight>
         </p>
         <div className="japan-cuisine-recipe">
           <FiBookOpen aria-hidden="true" />
@@ -117,7 +122,9 @@ function JapanCuisine() {
               {t("common.shortRecipe")}
             </p>
             <p className="japan-cuisine-recipe-text">
-              {t(`japan.cuisine.${currentCuisine.id}.recipe`)}
+              <JapanTermHighlight>
+                {t(`japan.cuisine.${currentCuisine.id}.recipe`)}
+              </JapanTermHighlight>
             </p>
           </div>
         </div>

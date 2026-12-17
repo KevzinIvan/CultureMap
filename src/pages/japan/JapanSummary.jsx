@@ -14,7 +14,7 @@ function JapanSummary() {
 
     const observer = new IntersectionObserver(
       ([entry]) => setIsSummaryVisible(entry.isIntersecting),
-      { root: summaryElement.parentElement },
+      { root: summaryElement.closest(".japan-page-scroller") },
     );
 
     observer.observe(summaryElement);

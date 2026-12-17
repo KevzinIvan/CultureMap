@@ -5,6 +5,8 @@ import aomoriImage from "../../assets/Japan/Festival/AomoriNebutaMatsuri.webp";
 import gionImage from "../../assets/Japan/Festival/GionMatsuri.webp";
 import sanjaImage from "../../assets/Japan/Festival/SanjaMatsuri.webp";
 import tenjinImage from "../../assets/Japan/Festival/TenjinMatsuri.webp";
+import sumoImage from "../../assets/Japan/Festival/Sumo.webp";
+import JapanTermHighlight from "./JapanTermHighlight";
 import "../../styles/japan/Japan-festivals.css";
 
 const festivals = [
@@ -12,6 +14,7 @@ const festivals = [
   { id: "gionMatsuri", src: gionImage },
   { id: "sanjaMatsuri", src: sanjaImage },
   { id: "tenjinMatsuri", src: tenjinImage },
+  { id: "sumo", src: sumoImage },
 ];
 
 function getSlidePosition(index, activeIndex) {
@@ -127,7 +130,9 @@ function JapanFestival() {
           {t(`japan.festivals.${currentFestival.id}.place`)}
         </p>
         <p className="japan-festival-description">
-          {t(`japan.festivals.${currentFestival.id}.description`)}
+          <JapanTermHighlight>
+            {t(`japan.festivals.${currentFestival.id}.description`)}
+          </JapanTermHighlight>
         </p>
       </div>
     </section>

@@ -1,6 +1,7 @@
 import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { FiMapPin, FiMessageCircle, FiVolume2 } from "react-icons/fi";
+import JapanPageScroll from "./JapanPageScroll";
 import JapanSummary from "./JapanSummary";
 import "../../styles/japan/Japan.css";
 import "../../styles/japan/Japan-responsive.css";
@@ -15,10 +16,10 @@ const dialectGroups = [
 
 const dialectAudio = {
   hokkaido: "/audio/japan-dialects/hokkaido.mp3",
-  tohoku: null,
-  nagoya: null,
-  kansai: null,
-  hakata: null,
+  tohoku: "/audio/japan-dialects/tohoku.mp3",
+  nagoya: "/audio/japan-dialects/nagoya.mp3",
+  kansai: "/audio/japan-dialects/kansai.mp3",
+  hakata: "/audio/japan-dialects/hakata.mp3",
 };
 
 function JapanDialects() {
@@ -29,7 +30,7 @@ function JapanDialects() {
   const audioSource = dialectAudio[selectedDialect];
 
   return (
-    <div className="japan-page">
+    <JapanPageScroll>
       <JapanSummary />
 
       <main className="japan-content">
@@ -135,7 +136,7 @@ function JapanDialects() {
           </div>
         </section>
       </main>
-    </div>
+    </JapanPageScroll>
   );
 }
 

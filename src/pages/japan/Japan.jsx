@@ -1,6 +1,8 @@
 import JapanCuisine from "./JapanCuisine";
+import JapanDescription from "./JapanDescription";
 import JapanFestival from "./JapanFestival";
 import JapanLandmark from "./JapanLandmark";
+import JapanPageScroll from "./JapanPageScroll";
 import JapanSeasons from "./JapanSeasons";
 import JapanSummary from "./JapanSummary";
 import "../../styles/japan/Japan.css";
@@ -8,10 +10,12 @@ import "../../styles/japan/Japan-responsive.css";
 
 function Japan() {
   return (
-    <div className="japan-page">
+    <JapanPageScroll>
       <JapanSummary />
 
       <main className="japan-content">
+        <JapanDescription />
+        <hr className="japan-description-separator" />
         <JapanSeasons />
         <hr />
         <JapanLandmark />
@@ -20,7 +24,7 @@ function Japan() {
         <hr />
         <JapanFestival />
       </main>
-    </div>
+    </JapanPageScroll>
   );
 }
 

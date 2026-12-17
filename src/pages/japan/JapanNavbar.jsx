@@ -2,7 +2,6 @@ import { useTranslation } from "react-i18next";
 import { NavLink } from "react-router-dom";
 import {
   FiArrowLeft,
-  FiHelpCircle,
   FiHome,
   FiMessageSquare,
 } from "react-icons/fi";
@@ -28,10 +27,6 @@ function JapanNavbar() {
           <FiMessageSquare aria-hidden="true" />
           <span>{t("common.dialects")}</span>
         </NavLink>
-        <NavLink className="japan-tool-link" to="/quiz">
-          <FiHelpCircle aria-hidden="true" />
-          <span>{t("common.quiz")}</span>
-        </NavLink>
         <div
           className="japan-language-switch"
           role="group"
@@ -49,11 +44,11 @@ function JapanNavbar() {
           <span aria-hidden="true">/</span>
           <button
             type="button"
-            aria-label={t("common.switchToIndonesian")}
-            aria-pressed={i18n.resolvedLanguage === "id"}
-            onClick={() => i18n.changeLanguage("id")}
+            aria-label={t("common.switchToJapanese")}
+            aria-pressed={i18n.resolvedLanguage === "jp"}
+            onClick={() => i18n.changeLanguage("jp")}
           >
-            ID
+            JP
           </button>
         </div>
       </nav>
