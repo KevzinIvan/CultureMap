@@ -1,5 +1,6 @@
 .explore-page {
   min-height: 100vh;
+  display: flow-root;
   background: #101820;
   color: white;
   overflow-x: clip;
@@ -61,7 +62,7 @@
   justify-content: center;
   align-items: center;
   width: 100%;
-  margin-top: -5px;
+  margin-top: 5px;
   transition: transform 280ms ease;
 }
 
@@ -83,10 +84,5 @@
 @media (max-width: 768px) {
   .explore-heading h1 {
     font-size: 30px;
-  }
-
-  .explore-globe {
-    transform: scale(0.75);
-    transform-origin: top center;
   }
 }

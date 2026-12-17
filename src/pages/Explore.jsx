@@ -1,20 +1,25 @@
+import { lazy, Suspense, useEffect, useState } from "react";
+import { NavLink, useNavigate } from "react-router-dom";
+import {
+  FiChevronRight,
+  FiHome,
+  FiCompass,
+  FiRepeat,
+  FiInfo,
+} from "react-icons/fi";
+import australiaImage from "../assets/Australia.webp";
+import japanImage from "../assets/Japan.webp";
+import chinaImage from "../assets/China.webp";
+import koreaImage from "../assets/Korea.webp";
+import americaImage from "../assets/America.webp";
+import franceImage from "../assets/France.webp";
+import indonesiaImage from "../assets/Indonesia.webp";
+import moroccoImage from "../assets/Morocco.webp";
+import brazilImage from "../assets/Brazil.webp";
+import "../styles/Explore.css";
+import "../styles/CountrySidebar.css";
 
-import { lazy, Suspense, useState } from 'react'
-import { NavLink, useNavigate } from 'react-router-dom'
-import { FiChevronRight, FiHome, FiCompass, FiRepeat, FiInfo } from 'react-icons/fi'
-import australiaImage from '../assets/Australia.webp'
-import japanImage from '../assets/Japan.webp'
-import chinaImage from '../assets/China.webp'
-import koreaImage from '../assets/Korea.webp'
-import americaImage from '../assets/America.webp'
-import franceImage from '../assets/France.webp'
-import indonesiaImage from '../assets/Indonesia.webp'
-import moroccoImage from '../assets/Morocco.webp'
-import brazilImage from '../assets/Brazil.webp'
-import '../styles/Explore.css'
-import '../styles/CountrySidebar.css'
-
-const GlobeView = lazy(() => import('../components/Globe'))
+const GlobeView = lazy(() => import("../components/Globe"));
 
 const countryImages = {
   Australia: australiaImage,
@@ -26,44 +31,79 @@ const countryImages = {
   America: americaImage,
   Morocco: moroccoImage,
   Brazil: brazilImage,
+};
+
+function getExploreGlobeSize() {
+  return {
+    width: Math.min(850, Math.max(240, window.innerWidth - 48)),
+    height: Math.min(700, Math.max(240, window.innerHeight - 250)),
+  };
 }
 
 function Explore() {
-  const navigate = useNavigate()
-  const [selectedContinent, setSelectedContinent] = useState(null)
-  const [selectedCountry, setSelectedCountry] = useState(null)
+  const navigate = useNavigate();
+  const [selectedContinent, setSelectedContinent] = useState(null);
+  const [selectedCountry, setSelectedCountry] = useState(null);
+  const [globeSize, setGlobeSize] = useState(getExploreGlobeSize);
   const selectedCountryImage = selectedCountry
     ? countryImages[selectedCountry.name]
-    : null
+    : null;
+
+  useEffect(() => {
+    const updateGlobeSize = () => setGlobeSize(getExploreGlobeSize());
+
+    window.addEventListener("resize", updateGlobeSize);
+    return () => window.removeEventListener("resize", updateGlobeSize);
+  }, []);
 
   return (
     <div className="explore-page">
       <nav className="navbar">
-        <h2 className="logo">Culture<span>Map</span></h2>
+        <h2 className="logo">
+          Culture<span>Map</span>
+        </h2>
 
         <div className="nav-links">
-          <NavLink to="/" end><FiHome aria-hidden="true" />Home</NavLink>
-          <NavLink to="/explore"><FiCompass aria-hidden="true" />Explore</NavLink>
-          <NavLink to="/translator"><FiRepeat aria-hidden="true" />Translator</NavLink>
-          <NavLink to="/about"><FiInfo aria-hidden="true" />About</NavLink>
+          <NavLink to="/" end>
+            <FiHome aria-hidden="true" />
+            Home
+          </NavLink>
+          <NavLink to="/explore">
+            <FiCompass aria-hidden="true" />
+            Explore
+          </NavLink>
+          <NavLink to="/translator">
+            <FiRepeat aria-hidden="true" />
+            Translator
+          </NavLink>
+          <NavLink to="/about">
+            <FiInfo aria-hidden="true" />
+            About
+          </NavLink>
         </div>
       </nav>
 
-      <main className={`explore-content${selectedCountry ? ' has-country-sidebar' : ''}`}>
+      <main
+        className={`explore-content${selectedCountry ? " has-country-sidebar" : ""}`}
+      >
         <div className="explore-heading">
           <p className="eyebrow">DISCOVER THE WORLD</p>
-          <h1>{selectedContinent ? `Explore ${selectedContinent}.` : 'Explore Cultures.'}</h1>
+          <h1>
+            {selectedContinent
+              ? `Explore ${selectedContinent}.`
+              : "Explore Cultures."}
+          </h1>
           <p>
             {selectedContinent
-              ? 'Select a country on the globe to discover its language, traditions, and culture.'
-              : 'Choose a continent to see its countries on the globe.'}
+              ? "Select a country on the globe to discover its language, traditions, and culture."
+              : "Choose a continent to see its countries on the globe."}
           </p>
           {selectedContinent ? (
             <button
               className="continent-back-button"
               onClick={() => {
-                setSelectedContinent(null)
-                setSelectedCountry(null)
+                setSelectedContinent(null);
+                setSelectedCountry(null);
               }}
             >
               Choose another continent
@@ -74,9 +114,12 @@ function Explore() {
         <div className="explore-globe">
           <Suspense fallback={null}>
             <GlobeView
-              width={850}
-              height={700}
+              width={globeSize.width}
+              height={globeSize.height}
               interactive={true}
+              minDistance={259}
+              maxDistance={495}
+              initialAltitude={2.3}
               selectedContinent={selectedContinent}
               onContinentClick={setSelectedContinent}
               onCountryClick={setSelectedCountry}
@@ -105,7 +148,9 @@ function Explore() {
               <div className="country-popup-content">
                 <p className="eyebrow">SELECTED COUNTRY</p>
                 <h2>{selectedCountry.name}</h2>
-                <p className="country-description">{selectedCountry.description}</p>
+                <p className="country-description">
+                  {selectedCountry.description}
+                </p>
                 <dl className="country-facts">
                   <div>
                     <dt>Language</dt>
@@ -123,7 +168,9 @@ function Explore() {
 
                 <button
                   className="country-explore-button"
-                  onClick={() => navigate(`/country/${selectedCountry.name.toLowerCase()}`)}
+                  onClick={() =>
+                    navigate(`/country/${selectedCountry.name.toLowerCase()}`)
+                  }
                 >
                   <span className="country-explore-title">
                     Explore {selectedCountry.name}
@@ -146,7 +193,7 @@ function Explore() {
         )}
       </main>
     </div>
-  )
+  );
 }
 
-export default Explore
+export default Explore;

@@ -2,11 +2,13 @@
 import { lazy, Suspense } from 'react'
 import { BrowserRouter, Routes, Route, NavLink } from 'react-router-dom'
 import { FiHome, FiCompass, FiRepeat, FiInfo, FiArrowRight } from 'react-icons/fi'
+import Footer from '../components/Footer'
 import '../styles/App.css'
 import '../styles/Home.css'
 
 const GlobeView = lazy(() => import('../components/Globe'))
 const Explore = lazy(() => import('./Explore'))
+const About = lazy(() => import('./About'))
 const Japan = lazy(() => import('./japan/Japan'))
 const JapanDialects = lazy(() => import('./japan/JapanDialects'))
 
@@ -47,10 +49,15 @@ function Home() {
 
         <div className="globe-container">
           <Suspense fallback={null}>
-            <GlobeView />
+            <GlobeView
+              zoomable={true}
+              minDistance={267}
+              maxDistance={670}
+            />
           </Suspense>
         </div>
       </main>
+      <Footer />
     </div>
   )
 }
@@ -62,6 +69,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/explore" element={<Explore />} />
+          <Route path="/about" element={<About />} />
           <Route path="/country/japan" element={<Japan />} />
           <Route path="/dialects" element={<JapanDialects />} />
         </Routes>

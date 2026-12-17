@@ -1,6 +1,6 @@
 
 import Globe from 'react-globe.gl'
-import { useRef } from 'react'
+import { useEffect, useRef } from 'react'
 import continents from '../data/continents'
 
 const countries = [
@@ -101,6 +101,10 @@ function GlobeView({
   width = 600,
   height = 600,
   interactive = false,
+  zoomable = interactive,
+  minDistance = 150,
+  maxDistance = 600,
+  initialAltitude,
   selectedContinent,
   onContinentClick,
   onCountryClick,
@@ -109,6 +113,53 @@ function GlobeView({
   const markers = selectedContinent
     ? countries.filter((country) => country.continent === selectedContinent)
     : continents
+
+  useEffect(() => {
+    let frameId
+    let attempts = 0
+
+    const configureControls = () => {
+      const globe = globeEl.current
+      if (!globe || typeof globe.controls !== 'function') {
+        attempts += 1
+        if (attempts < 120) {
+          frameId = requestAnimationFrame(configureControls)
+        } else {
+          console.error('Globe controls could not be initialized.')
+        }
+        return
+      }
+
+      const controls = globe.controls()
+      if (!controls) {
+        attempts += 1
+        if (attempts < 120) {
+          frameId = requestAnimationFrame(configureControls)
+        } else {
+          console.error('Globe controls could not be initialized.')
+        }
+        return
+      }
+
+      controls.enableZoom = zoomable
+      controls.autoRotate = !interactive
+      controls.autoRotateSpeed = 0.35
+
+      if (zoomable) {
+        controls.minDistance = minDistance
+        controls.maxDistance = maxDistance
+      }
+
+      const view = globe.pointOfView()
+      globe.pointOfView({
+        ...view,
+        altitude: initialAltitude ?? view.altitude * 0.82,
+      }, 0)
+    }
+
+    frameId = requestAnimationFrame(configureControls)
+    return () => cancelAnimationFrame(frameId)
+  }, [interactive, zoomable, minDistance, maxDistance, initialAltitude])
 
   return (
     <Globe
@@ -122,26 +173,6 @@ function GlobeView({
       showAtmosphere={true}
       atmosphereColor="#436cff"
       atmosphereAltitude={0.14}
-
-      onGlobeReady={() => {
-        const controls = globeEl.current.controls()
-
-        controls.enableZoom = interactive
-        controls.autoRotate = !interactive
-        controls.autoRotateSpeed = 0.35
-
-        if (interactive) {
-          controls.minDistance = 150
-          controls.maxDistance = 600
-        }
-
-        const view = globeEl.current.pointOfView()
-
-        globeEl.current.pointOfView({
-          ...view,
-          altitude: view.altitude * 0.82,
-        }, 0)
-      }}
 
       htmlElementsData={markers}
       htmlLat="lat"
