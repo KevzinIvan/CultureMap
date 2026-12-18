@@ -5,7 +5,7 @@ import aomoriImage from "../../assets/Japan/Festival/AomoriNebutaMatsuri.webp";
 import gionImage from "../../assets/Japan/Festival/GionMatsuri.webp";
 import sanjaImage from "../../assets/Japan/Festival/SanjaMatsuri.webp";
 import tenjinImage from "../../assets/Japan/Festival/TenjinMatsuri.webp";
-import sumoImage from "../../assets/Japan/Festival/Sumo.webp";
+import sumoImage from "../../assets/Japan/Festival/sumo.webp";
 import JapanTermHighlight from "./JapanTermHighlight";
 import "../../styles/japan/Japan-festivals.css";
 
